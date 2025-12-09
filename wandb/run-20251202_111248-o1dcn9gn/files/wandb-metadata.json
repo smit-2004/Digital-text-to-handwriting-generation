@@ -1,0 +1,58 @@
+{
+  "os": "Windows-10-10.0.19045-SP0",
+  "python": "CPython 3.12.2",
+  "startedAt": "2025-12-02T05:42:48.916577Z",
+  "args": [
+    "--wandb",
+    "--resume",
+    "--g_lr",
+    "1e-5",
+    "--d_lr",
+    "1e-5",
+    "--ocr_lr",
+    "1e-5",
+    "--w_lr",
+    "1e-5",
+    "--epochs",
+    "300",
+    "--save_model",
+    "10",
+    "--save_model_history",
+    "10",
+    "--batch_size",
+    "8",
+    "--tag",
+    "my_iam_rund"
+  ],
+  "program": "C:\\Mtech\\CVIP Project\\vatr-main\\train.py",
+  "codePath": "train.py",
+  "codePathLocal": "train.py",
+  "email": "smitkareliya08@gmail.com",
+  "root": "C:\\Mtech\\CVIP Project\\vatr-main",
+  "host": "LAPTOP-2LALBNR4",
+  "executable": "C:\\Users\\lenovo\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+  "cpu_count": 4,
+  "cpu_count_logical": 8,
+  "gpu": "NVIDIA GeForce GTX 1650",
+  "gpu_count": 1,
+  "disk": {
+    "/": {
+      "total": "510770802688",
+      "used": "461109587968"
+    }
+  },
+  "memory": {
+    "total": "8451309568"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA GeForce GTX 1650",
+      "memoryTotal": "4294967296",
+      "cudaCores": 896,
+      "architecture": "Turing",
+      "uuid": "GPU-141900c0-5cfc-847d-dc43-fecd243251de"
+    }
+  ],
+  "cudaVersion": "12.7",
+  "writerId": "ye8sz5sgw31vlb7acw6yqpfkxjgilbzg"
+}

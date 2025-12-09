@@ -1,0 +1,168 @@
+_wandb:
+    value:
+        cli_version: 0.23.0
+        e:
+            ye8sz5sgw31vlb7acw6yqpfkxjgilbzg:
+                args:
+                    - --wandb
+                    - --resume
+                    - --g_lr
+                    - "1e-5"
+                    - --d_lr
+                    - "1e-5"
+                    - --ocr_lr
+                    - "1e-5"
+                    - --w_lr
+                    - "1e-5"
+                    - --epochs
+                    - "300"
+                    - --save_model
+                    - "10"
+                    - --save_model_history
+                    - "10"
+                    - --batch_size
+                    - "8"
+                    - --tag
+                    - my_iam_rund
+                codePath: train.py
+                codePathLocal: train.py
+                cpu_count: 4
+                cpu_count_logical: 8
+                cudaVersion: "12.7"
+                disk:
+                    /:
+                        total: "510770802688"
+                        used: "461109587968"
+                email: smitkareliya08@gmail.com
+                executable: C:\Users\lenovo\AppData\Local\Programs\Python\Python312\python.exe
+                gpu: NVIDIA GeForce GTX 1650
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Turing
+                      cudaCores: 896
+                      memoryTotal: "4294967296"
+                      name: NVIDIA GeForce GTX 1650
+                      uuid: GPU-141900c0-5cfc-847d-dc43-fecd243251de
+                host: LAPTOP-2LALBNR4
+                memory:
+                    total: "8451309568"
+                os: Windows-10-10.0.19045-SP0
+                program: C:\Mtech\CVIP Project\vatr-main\train.py
+                python: CPython 3.12.2
+                root: C:\Mtech\CVIP Project\vatr-main
+                startedAt: "2025-12-02T05:42:48.916577Z"
+                writerId: ye8sz5sgw31vlb7acw6yqpfkxjgilbzg
+        m: []
+        python_version: 3.12.2
+        t:
+            "1":
+                - 1
+                - 41
+            "2":
+                - 1
+                - 41
+            "3":
+                - 1
+                - 13
+                - 14
+                - 16
+            "4": 3.12.2
+            "5": 0.23.0
+            "8":
+                - 3
+            "12": 0.23.0
+            "13": windows-amd64
+add_noise:
+    value: false
+all_chars:
+    value: false
+batch_size:
+    value: 8
+d_lr:
+    value: 1e-05
+dataset:
+    value: IAM
+device:
+    value: cuda
+english_words_path:
+    value: files/english_words.txt
+epochs:
+    value: 300
+exp_name:
+    value: IAM-339-15-E3D3-LR1e-05-bs8-my_iam_rund
+feat_model_path:
+    value: files/resnet_18_pretrained.pth
+g_lr:
+    value: 1e-05
+img_height:
+    value: 32
+is_cycle:
+    value: false
+is_kld:
+    value: false
+is_seq:
+    value: true
+label_encoder:
+    value: default
+no_ocr_loss:
+    value: false
+no_writer_loss:
+    value: false
+num_critic_docr_train:
+    value: 1
+num_critic_dwl_train:
+    value: 1
+num_critic_gocr_train:
+    value: 2
+num_critic_gwl_train:
+    value: 2
+num_examples:
+    value: 15
+num_fid_freq:
+    value: 100
+num_words:
+    value: 3
+num_workers:
+    value: 0
+num_writers:
+    value: 339
+ocr_lr:
+    value: 1e-05
+query_input:
+    value: unifont
+query_linear:
+    value: true
+resolution:
+    value: 16
+resume:
+    value: true
+save_model:
+    value: 10
+save_model_history:
+    value: 10
+save_model_path:
+    value: saved_models
+seed:
+    value: 742
+tag:
+    value: my_iam_rund
+tn_dec_layers:
+    value: 3
+tn_dim_feedforward:
+    value: 512
+tn_dropout:
+    value: 0.1
+tn_enc_layers:
+    value: 3
+tn_hidden_dim:
+    value: 512
+tn_nheads:
+    value: 8
+vocab_size:
+    value: 80
+w_lr:
+    value: 1e-05
+wandb:
+    value: true
+writer_loss_weight:
+    value: 1

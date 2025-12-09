@@ -1,0 +1,1607 @@
+Starting training
+Epoch 190 4.76% running, current time: 12.94 s
+Epoch 190 9.52% running, current time: 26.95 s
+Epoch 190 14.29% running, current time: 38.68 s
+Epoch 190 19.05% running, current time: 49.14 s
+Epoch 190 23.81% running, current time: 65.57 s
+Epoch 190 30.95% running, current time: 76.37 s
+Epoch 190 33.33% running, current time: 90.93 s
+Epoch 190 42.86% running, current time: 106.56 s
+Epoch 190 52.38% running, current time: 130.91 s
+Epoch 190 61.90% running, current time: 158.49 s
+Epoch 190 66.67% running, current time: 176.73 s
+Epoch 190 71.43% running, current time: 197.69 s
+Epoch 190 76.19% running, current time: 219.74 s
+Epoch 190 80.95% running, current time: 231.48 s
+Epoch 190 85.71% running, current time: 241.67 s
+Epoch 190 90.48% running, current time: 253.62 s
+Epoch 190 95.24% running, current time: 276.22 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 190, 'TIME': 278.78955817222595, 'LOSSES': {'G': tensor(3.4035, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.0574, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(3.0153, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(1.9429, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(4.6196, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 191 2.38% running, current time: 10.09 s
+Epoch 191 7.14% running, current time: 20.23 s
+Epoch 191 9.52% running, current time: 30.92 s
+Epoch 191 16.67% running, current time: 41.00 s
+Epoch 191 19.05% running, current time: 51.11 s
+Epoch 191 28.57% running, current time: 70.70 s
+Epoch 191 33.33% running, current time: 86.29 s
+Epoch 191 40.48% running, current time: 97.12 s
+Epoch 191 47.62% running, current time: 110.65 s
+Epoch 191 54.76% running, current time: 121.29 s
+Epoch 191 61.90% running, current time: 138.22 s
+Epoch 191 71.43% running, current time: 152.70 s
+Epoch 191 80.95% running, current time: 167.71 s
+Epoch 191 90.48% running, current time: 184.82 s
+{'EPOCH': 191, 'TIME': 194.04013419151306, 'LOSSES': {'G': tensor(1.9662, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.3529, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(3.5785, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(1.6384, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(4.0305, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 192 4.76% running, current time: 14.15 s
+Epoch 192 14.29% running, current time: 29.92 s
+Epoch 192 19.05% running, current time: 40.41 s
+Epoch 192 28.57% running, current time: 59.52 s
+Epoch 192 38.10% running, current time: 73.62 s
+Epoch 192 42.86% running, current time: 84.35 s
+Epoch 192 47.62% running, current time: 96.12 s
+Epoch 192 57.14% running, current time: 111.47 s
+Epoch 192 66.67% running, current time: 128.63 s
+Epoch 192 76.19% running, current time: 148.27 s
+Epoch 192 85.71% running, current time: 163.09 s
+Epoch 192 95.24% running, current time: 183.62 s
+{'EPOCH': 192, 'TIME': 184.8034348487854, 'LOSSES': {'G': tensor(3.5482, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.6202, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.3069, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.3133, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.5937, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(4.2010, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.6373, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(4.0420, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 193 4.76% running, current time: 12.71 s
+Epoch 193 14.29% running, current time: 29.79 s
+Epoch 193 23.81% running, current time: 41.69 s
+Epoch 193 28.57% running, current time: 56.81 s
+Epoch 193 38.10% running, current time: 69.41 s
+Epoch 193 47.62% running, current time: 83.32 s
+Epoch 193 57.14% running, current time: 98.04 s
+Epoch 193 66.67% running, current time: 111.51 s
+Epoch 193 76.19% running, current time: 124.70 s
+Epoch 193 85.71% running, current time: 136.42 s
+Epoch 193 95.24% running, current time: 149.35 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 193, 'TIME': 150.41340708732605, 'LOSSES': {'G': tensor(5.0644, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.3085, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.0246, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.4751, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.2179, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 194 4.76% running, current time: 12.66 s
+Epoch 194 14.29% running, current time: 28.69 s
+Epoch 194 21.43% running, current time: 39.41 s
+Epoch 194 28.57% running, current time: 51.49 s
+Epoch 194 38.10% running, current time: 68.36 s
+Epoch 194 47.62% running, current time: 82.30 s
+Epoch 194 57.14% running, current time: 97.49 s
+Epoch 194 61.90% running, current time: 107.74 s
+Epoch 194 71.43% running, current time: 127.01 s
+Epoch 194 78.57% running, current time: 137.25 s
+Epoch 194 85.71% running, current time: 154.22 s
+Epoch 194 95.24% running, current time: 172.64 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 194, 'TIME': 174.07730150222778, 'LOSSES': {'G': tensor(5.4283, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.0009, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.0009, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.8258, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(3.2633, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(1.8363, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.8046, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 195 0.00% running, current time: 12.21 s
+Epoch 195 7.14% running, current time: 22.31 s
+Epoch 195 14.29% running, current time: 35.76 s
+Epoch 195 23.81% running, current time: 58.21 s
+Epoch 195 28.57% running, current time: 71.85 s
+Epoch 195 38.10% running, current time: 86.11 s
+Epoch 195 42.86% running, current time: 100.48 s
+Epoch 195 52.38% running, current time: 115.53 s
+Epoch 195 61.90% running, current time: 127.74 s
+Epoch 195 69.05% running, current time: 137.92 s
+Epoch 195 76.19% running, current time: 152.39 s
+Epoch 195 85.71% running, current time: 168.95 s
+Epoch 195 95.24% running, current time: 186.45 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 195, 'TIME': 187.68780875205994, 'LOSSES': {'G': tensor(3.9233, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.3086, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.1511, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.8194, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(4.1072, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 196 4.76% running, current time: 15.32 s
+Epoch 196 11.90% running, current time: 25.62 s
+Epoch 196 19.05% running, current time: 36.83 s
+Epoch 196 28.57% running, current time: 51.08 s
+Epoch 196 38.10% running, current time: 66.67 s
+Epoch 196 47.62% running, current time: 82.23 s
+Epoch 196 57.14% running, current time: 97.94 s
+Epoch 196 66.67% running, current time: 114.56 s
+Epoch 196 76.19% running, current time: 132.02 s
+Epoch 196 85.71% running, current time: 148.75 s
+Epoch 196 95.24% running, current time: 163.20 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 196, 'TIME': 164.44250679016113, 'LOSSES': {'G': tensor(2.3206, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.0642, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.0642, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.2950, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(2.7909, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.1405, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.5573, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 197 0.00% running, current time: 11.63 s
+Epoch 197 9.52% running, current time: 26.49 s
+Epoch 197 19.05% running, current time: 42.61 s
+Epoch 197 28.57% running, current time: 60.27 s
+Epoch 197 38.10% running, current time: 75.28 s
+Epoch 197 47.62% running, current time: 91.19 s
+Epoch 197 54.76% running, current time: 101.99 s
+Epoch 197 61.90% running, current time: 116.29 s
+Epoch 197 71.43% running, current time: 132.10 s
+Epoch 197 80.95% running, current time: 146.78 s
+Epoch 197 90.48% running, current time: 163.26 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 197, 'TIME': 172.17532682418823, 'LOSSES': {'G': tensor(4.2003, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.5936, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(7.7262, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.8451, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(2.9558, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 198 0.00% running, current time: 17.61 s
+Epoch 198 9.52% running, current time: 32.14 s
+Epoch 198 19.05% running, current time: 48.57 s
+Epoch 198 23.81% running, current time: 62.91 s
+Epoch 198 28.57% running, current time: 74.11 s
+Epoch 198 33.33% running, current time: 84.66 s
+Epoch 198 42.86% running, current time: 98.30 s
+Epoch 198 52.38% running, current time: 123.71 s
+Epoch 198 61.90% running, current time: 141.90 s
+Epoch 198 71.43% running, current time: 157.67 s
+Epoch 198 80.95% running, current time: 174.49 s
+Epoch 198 88.10% running, current time: 185.41 s
+Epoch 198 90.48% running, current time: 196.21 s
+Epoch 198 97.62% running, current time: 206.67 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 198, 'TIME': 206.67316913604736, 'LOSSES': {'G': tensor(4.6571, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.0199, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.0199, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.9125, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(1.9727, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.1309, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(4.1574, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 199 4.76% running, current time: 15.67 s
+Epoch 199 14.29% running, current time: 30.05 s
+Epoch 199 23.81% running, current time: 50.62 s
+Epoch 199 30.95% running, current time: 60.72 s
+Epoch 199 38.10% running, current time: 76.15 s
+Epoch 199 45.24% running, current time: 87.04 s
+Epoch 199 50.00% running, current time: 97.43 s
+Epoch 199 57.14% running, current time: 117.05 s
+Epoch 199 66.67% running, current time: 132.40 s
+Epoch 199 73.81% running, current time: 143.09 s
+Epoch 199 80.95% running, current time: 156.37 s
+Epoch 199 85.71% running, current time: 166.90 s
+Epoch 199 95.24% running, current time: 183.64 s
+{'EPOCH': 199, 'TIME': 185.0687472820282, 'LOSSES': {'G': tensor(3.3337, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.0570, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.4846, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(1.9714, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.0046, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 200 4.76% running, current time: 11.85 s
+Epoch 200 14.29% running, current time: 27.42 s
+Epoch 200 23.81% running, current time: 43.23 s
+Epoch 200 28.57% running, current time: 54.02 s
+Epoch 200 33.33% running, current time: 65.22 s
+Epoch 200 42.86% running, current time: 79.88 s
+Epoch 200 47.62% running, current time: 90.02 s
+Epoch 200 57.14% running, current time: 107.70 s
+Epoch 200 66.67% running, current time: 121.60 s
+Epoch 200 76.19% running, current time: 137.33 s
+Epoch 200 80.95% running, current time: 148.95 s
+Epoch 200 90.48% running, current time: 163.10 s
+{'EPOCH': 200, 'TIME': 172.59505772590637, 'LOSSES': {'G': tensor(2.7277, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.0878, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.0286, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.0592, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.6285, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(4.3484, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.8640, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(2.5255, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 201 0.00% running, current time: 11.29 s
+Epoch 201 9.52% running, current time: 25.60 s
+Epoch 201 19.05% running, current time: 40.90 s
+Epoch 201 28.57% running, current time: 54.71 s
+Epoch 201 38.10% running, current time: 71.61 s
+Epoch 201 47.62% running, current time: 89.11 s
+Epoch 201 57.14% running, current time: 103.34 s
+Epoch 201 66.67% running, current time: 116.39 s
+Epoch 201 71.43% running, current time: 129.67 s
+Epoch 201 80.95% running, current time: 140.92 s
+Epoch 201 90.48% running, current time: 155.48 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 201, 'TIME': 164.6240828037262, 'LOSSES': {'G': tensor(3.3201, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.0773, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.0773, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.8911, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.1586, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.5135, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(4.0310, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 202 2.38% running, current time: 10.95 s
+Epoch 202 4.76% running, current time: 25.04 s
+Epoch 202 14.29% running, current time: 41.88 s
+Epoch 202 19.05% running, current time: 53.34 s
+Epoch 202 23.81% running, current time: 64.65 s
+Epoch 202 33.33% running, current time: 82.94 s
+Epoch 202 42.86% running, current time: 100.11 s
+Epoch 202 47.62% running, current time: 113.31 s
+Epoch 202 57.14% running, current time: 126.68 s
+Epoch 202 61.90% running, current time: 138.23 s
+Epoch 202 66.67% running, current time: 153.30 s
+Epoch 202 76.19% running, current time: 178.73 s
+Epoch 202 85.71% running, current time: 196.27 s
+Epoch 202 92.86% running, current time: 206.64 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 202, 'TIME': 214.2112729549408, 'LOSSES': {'G': tensor(3.0949, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.0994, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.4598, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(1.7117, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(4.0438, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 203 4.76% running, current time: 22.44 s
+Epoch 203 14.29% running, current time: 35.36 s
+Epoch 203 23.81% running, current time: 49.06 s
+Epoch 203 33.33% running, current time: 66.31 s
+Epoch 203 42.86% running, current time: 86.87 s
+Epoch 203 52.38% running, current time: 101.21 s
+Epoch 203 61.90% running, current time: 117.50 s
+Epoch 203 71.43% running, current time: 134.31 s
+Epoch 203 76.19% running, current time: 145.33 s
+Epoch 203 85.71% running, current time: 168.85 s
+Epoch 203 95.24% running, current time: 187.79 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 203, 'TIME': 188.95438265800476, 'LOSSES': {'G': tensor(4.3720, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.6178, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(3.4788, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.7656, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.3114, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 204 2.38% running, current time: 10.57 s
+Epoch 204 9.52% running, current time: 23.60 s
+Epoch 204 14.29% running, current time: 34.90 s
+Epoch 204 23.81% running, current time: 49.25 s
+Epoch 204 28.57% running, current time: 59.27 s
+Epoch 204 35.71% running, current time: 69.44 s
+Epoch 204 42.86% running, current time: 84.28 s
+Epoch 204 52.38% running, current time: 108.76 s
+Epoch 204 61.90% running, current time: 120.31 s
+Epoch 204 71.43% running, current time: 134.78 s
+Epoch 204 80.95% running, current time: 151.17 s
+Epoch 204 88.10% running, current time: 161.44 s
+Epoch 204 95.24% running, current time: 179.36 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 204, 'TIME': 180.70743060112, 'LOSSES': {'G': tensor(5.8515, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.0179, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.0179, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.2816, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(6.4761, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(3.4468, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(4.4793, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 205 4.76% running, current time: 10.10 s
+Epoch 205 9.52% running, current time: 22.18 s
+Epoch 205 16.67% running, current time: 32.68 s
+Epoch 205 23.81% running, current time: 49.17 s
+Epoch 205 30.95% running, current time: 59.55 s
+Epoch 205 35.71% running, current time: 70.17 s
+Epoch 205 38.10% running, current time: 83.81 s
+Epoch 205 45.24% running, current time: 95.02 s
+Epoch 205 50.00% running, current time: 105.73 s
+Epoch 205 57.14% running, current time: 122.71 s
+Epoch 205 66.67% running, current time: 146.69 s
+Epoch 205 71.43% running, current time: 163.76 s
+Epoch 205 80.95% running, current time: 180.69 s
+Epoch 205 85.71% running, current time: 197.39 s
+Epoch 205 90.48% running, current time: 208.24 s
+Epoch 205 95.24% running, current time: 218.31 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 205, 'TIME': 219.46632528305054, 'LOSSES': {'G': tensor(6.5104, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.1638, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.1638, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.4777, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(11.2804, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.6910, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(4.8029, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 206 4.76% running, current time: 16.28 s
+Epoch 206 14.29% running, current time: 27.78 s
+Epoch 206 21.43% running, current time: 38.17 s
+Epoch 206 23.81% running, current time: 50.91 s
+Epoch 206 33.33% running, current time: 63.99 s
+Epoch 206 38.10% running, current time: 74.86 s
+Epoch 206 47.62% running, current time: 89.27 s
+Epoch 206 57.14% running, current time: 108.37 s
+Epoch 206 66.67% running, current time: 119.95 s
+Epoch 206 73.81% running, current time: 131.07 s
+Epoch 206 76.19% running, current time: 143.37 s
+Epoch 206 85.71% running, current time: 163.76 s
+Epoch 206 95.24% running, current time: 179.04 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 206, 'TIME': 180.4424295425415, 'LOSSES': {'G': tensor(3.2838, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.0463, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.0463, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.7386, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.8281, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.6708, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.9688, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 207 4.76% running, current time: 13.43 s
+Epoch 207 14.29% running, current time: 36.97 s
+Epoch 207 19.05% running, current time: 47.33 s
+Epoch 207 26.19% running, current time: 57.96 s
+Epoch 207 33.33% running, current time: 77.18 s
+Epoch 207 42.86% running, current time: 90.07 s
+Epoch 207 47.62% running, current time: 103.88 s
+Epoch 207 57.14% running, current time: 115.89 s
+Epoch 207 66.67% running, current time: 131.74 s
+Epoch 207 76.19% running, current time: 145.45 s
+Epoch 207 83.33% running, current time: 156.16 s
+Epoch 207 90.48% running, current time: 174.03 s
+{'EPOCH': 207, 'TIME': 182.1856598854065, 'LOSSES': {'G': tensor(-0.0486, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.1026, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.1026, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.6505, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(10.0997, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(3.0532, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(4.0118, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 208 4.76% running, current time: 13.16 s
+Epoch 208 11.90% running, current time: 23.35 s
+Epoch 208 19.05% running, current time: 39.17 s
+Epoch 208 26.19% running, current time: 49.66 s
+Epoch 208 33.33% running, current time: 68.51 s
+Epoch 208 40.48% running, current time: 78.64 s
+Epoch 208 47.62% running, current time: 95.55 s
+Epoch 208 54.76% running, current time: 106.19 s
+Epoch 208 61.90% running, current time: 126.00 s
+Epoch 208 71.43% running, current time: 143.48 s
+Epoch 208 78.57% running, current time: 153.74 s
+Epoch 208 85.71% running, current time: 167.31 s
+Epoch 208 95.24% running, current time: 182.25 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 208, 'TIME': 183.46750950813293, 'LOSSES': {'G': tensor(4.0635, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.1297, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.6477, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.5347, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.7347, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 209 0.00% running, current time: 10.04 s
+Epoch 209 9.52% running, current time: 26.42 s
+Epoch 209 19.05% running, current time: 43.50 s
+Epoch 209 26.19% running, current time: 53.65 s
+Epoch 209 28.57% running, current time: 67.25 s
+Epoch 209 33.33% running, current time: 83.22 s
+Epoch 209 42.86% running, current time: 105.99 s
+Epoch 209 52.38% running, current time: 121.84 s
+Epoch 209 61.90% running, current time: 137.33 s
+Epoch 209 71.43% running, current time: 154.29 s
+Epoch 209 80.95% running, current time: 170.30 s
+Epoch 209 85.71% running, current time: 181.92 s
+Epoch 209 95.24% running, current time: 199.16 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 209, 'TIME': 200.48656606674194, 'LOSSES': {'G': tensor(2.9734, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.4313, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.4313, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.9127, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(13.3522, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.6173, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.4150, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 210 4.76% running, current time: 23.45 s
+Epoch 210 9.52% running, current time: 33.66 s
+Epoch 210 16.67% running, current time: 44.06 s
+Epoch 210 19.05% running, current time: 54.87 s
+Epoch 210 23.81% running, current time: 67.77 s
+Epoch 210 33.33% running, current time: 82.43 s
+Epoch 210 42.86% running, current time: 97.53 s
+Epoch 210 52.38% running, current time: 109.40 s
+Epoch 210 61.90% running, current time: 126.14 s
+Epoch 210 71.43% running, current time: 140.65 s
+Epoch 210 78.57% running, current time: 151.02 s
+Epoch 210 85.71% running, current time: 166.30 s
+Epoch 210 90.48% running, current time: 178.81 s
+Epoch 210 95.24% running, current time: 189.94 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 210, 'TIME': 190.96625328063965, 'LOSSES': {'G': tensor(2.8611, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.2028, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.2028, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.5701, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.2251, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(3.5302, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.7215, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 211 4.76% running, current time: 15.67 s
+Epoch 211 14.29% running, current time: 29.10 s
+Epoch 211 19.05% running, current time: 44.80 s
+Epoch 211 26.19% running, current time: 55.01 s
+Epoch 211 33.33% running, current time: 68.31 s
+Epoch 211 38.10% running, current time: 79.44 s
+Epoch 211 47.62% running, current time: 96.01 s
+Epoch 211 57.14% running, current time: 111.98 s
+Epoch 211 66.67% running, current time: 126.66 s
+Epoch 211 76.19% running, current time: 140.84 s
+Epoch 211 85.71% running, current time: 158.24 s
+Epoch 211 95.24% running, current time: 173.10 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 211, 'TIME': 174.2939579486847, 'LOSSES': {'G': tensor(6.3063, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.3384, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.3384, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.0297, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(6.1062, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.0877, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.0237, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 212 4.76% running, current time: 12.81 s
+Epoch 212 14.29% running, current time: 26.64 s
+Epoch 212 23.81% running, current time: 43.93 s
+Epoch 212 33.33% running, current time: 61.44 s
+Epoch 212 38.10% running, current time: 74.31 s
+Epoch 212 47.62% running, current time: 88.90 s
+Epoch 212 54.76% running, current time: 98.93 s
+Epoch 212 61.90% running, current time: 123.20 s
+Epoch 212 69.05% running, current time: 134.06 s
+Epoch 212 76.19% running, current time: 146.18 s
+Epoch 212 85.71% running, current time: 165.40 s
+Epoch 212 92.86% running, current time: 175.63 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 212, 'TIME': 185.4130289554596, 'LOSSES': {'G': tensor(1.8055, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.6721, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.3641, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.3682, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(4.5790, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 213 4.76% running, current time: 11.87 s
+Epoch 213 9.52% running, current time: 24.46 s
+Epoch 213 14.29% running, current time: 37.92 s
+Epoch 213 21.43% running, current time: 48.44 s
+Epoch 213 28.57% running, current time: 68.28 s
+Epoch 213 38.10% running, current time: 90.70 s
+Epoch 213 42.86% running, current time: 105.77 s
+Epoch 213 52.38% running, current time: 124.52 s
+Epoch 213 57.14% running, current time: 135.26 s
+Epoch 213 64.29% running, current time: 146.02 s
+Epoch 213 69.05% running, current time: 157.03 s
+Epoch 213 71.43% running, current time: 170.44 s
+Epoch 213 76.19% running, current time: 181.18 s
+Epoch 213 85.71% running, current time: 195.61 s
+Epoch 213 95.24% running, current time: 215.95 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 213, 'TIME': 217.09727549552917, 'LOSSES': {'G': tensor(4.9604, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.1130, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.1130, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.9335, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(3.3356, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.4276, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.0888, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 214 4.76% running, current time: 15.61 s
+Epoch 214 14.29% running, current time: 31.57 s
+Epoch 214 19.05% running, current time: 46.76 s
+Epoch 214 28.57% running, current time: 60.50 s
+Epoch 214 38.10% running, current time: 76.19 s
+Epoch 214 47.62% running, current time: 89.40 s
+Epoch 214 57.14% running, current time: 103.42 s
+Epoch 214 66.67% running, current time: 115.52 s
+Epoch 214 76.19% running, current time: 129.97 s
+Epoch 214 83.33% running, current time: 141.54 s
+Epoch 214 88.10% running, current time: 151.73 s
+Epoch 214 95.24% running, current time: 167.17 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 214, 'TIME': 168.4921908378601, 'LOSSES': {'G': tensor(3.9470, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.5826, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(9.5411, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.3980, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.8711, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 215 4.76% running, current time: 15.11 s
+Epoch 215 11.90% running, current time: 25.69 s
+Epoch 215 19.05% running, current time: 44.49 s
+Epoch 215 28.57% running, current time: 60.94 s
+Epoch 215 38.10% running, current time: 77.89 s
+Epoch 215 45.24% running, current time: 88.35 s
+Epoch 215 52.38% running, current time: 108.82 s
+Epoch 215 61.90% running, current time: 124.69 s
+Epoch 215 66.67% running, current time: 135.09 s
+Epoch 215 76.19% running, current time: 153.16 s
+Epoch 215 85.71% running, current time: 168.91 s
+Epoch 215 90.48% running, current time: 182.94 s
+Epoch 215 95.24% running, current time: 196.58 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 215, 'TIME': 197.72148871421814, 'LOSSES': {'G': tensor(4.0680, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.8448, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(3.0794, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.9405, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.6066, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 216 4.76% running, current time: 16.73 s
+Epoch 216 11.90% running, current time: 27.07 s
+Epoch 216 19.05% running, current time: 45.72 s
+Epoch 216 26.19% running, current time: 55.87 s
+Epoch 216 28.57% running, current time: 66.30 s
+Epoch 216 33.33% running, current time: 80.53 s
+Epoch 216 42.86% running, current time: 94.92 s
+Epoch 216 52.38% running, current time: 114.16 s
+Epoch 216 61.90% running, current time: 130.96 s
+Epoch 216 71.43% running, current time: 146.13 s
+Epoch 216 78.57% running, current time: 156.99 s
+Epoch 216 85.71% running, current time: 172.51 s
+Epoch 216 95.24% running, current time: 186.07 s
+{'EPOCH': 216, 'TIME': 187.48840284347534, 'LOSSES': {'G': tensor(-0.0385, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.1011, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(4.8028, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(1.6364, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(4.2579, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 217 0.00% running, current time: 10.53 s
+Epoch 217 4.76% running, current time: 22.46 s
+Epoch 217 14.29% running, current time: 38.99 s
+Epoch 217 19.05% running, current time: 52.18 s
+Epoch 217 23.81% running, current time: 64.41 s
+Epoch 217 30.95% running, current time: 74.64 s
+Epoch 217 38.10% running, current time: 88.58 s
+Epoch 217 47.62% running, current time: 104.95 s
+Epoch 217 57.14% running, current time: 121.25 s
+Epoch 217 61.90% running, current time: 134.64 s
+Epoch 217 66.67% running, current time: 148.40 s
+Epoch 217 73.81% running, current time: 158.53 s
+Epoch 217 80.95% running, current time: 172.01 s
+Epoch 217 88.10% running, current time: 183.67 s
+Epoch 217 95.24% running, current time: 198.76 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 217, 'TIME': 199.97257900238037, 'LOSSES': {'G': tensor(2.9299, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.1509, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.1315, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.0194, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.7805, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.4421, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.4332, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.9912, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 218 4.76% running, current time: 16.28 s
+Epoch 218 14.29% running, current time: 37.44 s
+Epoch 218 21.43% running, current time: 47.85 s
+Epoch 218 28.57% running, current time: 64.41 s
+Epoch 218 38.10% running, current time: 80.80 s
+Epoch 218 47.62% running, current time: 96.49 s
+Epoch 218 57.14% running, current time: 109.55 s
+Epoch 218 66.67% running, current time: 123.84 s
+Epoch 218 73.81% running, current time: 134.47 s
+Epoch 218 80.95% running, current time: 156.00 s
+Epoch 218 85.71% running, current time: 166.19 s
+Epoch 218 95.24% running, current time: 181.32 s
+{'EPOCH': 218, 'TIME': 182.588529586792, 'LOSSES': {'G': tensor(2.1702, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(1.3997, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.2060, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(1.1937, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.6532, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(6.6871, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.7446, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(4.4565, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 219 4.76% running, current time: 12.26 s
+Epoch 219 11.90% running, current time: 23.49 s
+Epoch 219 19.05% running, current time: 35.27 s
+Epoch 219 26.19% running, current time: 45.51 s
+Epoch 219 28.57% running, current time: 56.99 s
+Epoch 219 38.10% running, current time: 69.77 s
+Epoch 219 42.86% running, current time: 79.82 s
+Epoch 219 52.38% running, current time: 93.77 s
+Epoch 219 61.90% running, current time: 108.92 s
+Epoch 219 66.67% running, current time: 119.46 s
+Epoch 219 76.19% running, current time: 144.57 s
+Epoch 219 85.71% running, current time: 166.76 s
+Epoch 219 95.24% running, current time: 181.98 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 219, 'TIME': 183.1280882358551, 'LOSSES': {'G': tensor(3.2911, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.1593, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(2.6471, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.4996, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(4.0972, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 220 4.76% running, current time: 10.88 s
+Epoch 220 14.29% running, current time: 25.76 s
+Epoch 220 19.05% running, current time: 38.98 s
+Epoch 220 23.81% running, current time: 50.79 s
+Epoch 220 28.57% running, current time: 64.81 s
+Epoch 220 38.10% running, current time: 79.60 s
+Epoch 220 42.86% running, current time: 90.83 s
+Epoch 220 52.38% running, current time: 106.92 s
+Epoch 220 61.90% running, current time: 118.37 s
+Epoch 220 66.67% running, current time: 135.66 s
+Epoch 220 76.19% running, current time: 152.07 s
+Epoch 220 85.71% running, current time: 165.77 s
+Epoch 220 92.86% running, current time: 176.10 s
+Epoch 220 97.62% running, current time: 186.37 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 220, 'TIME': 186.3723180294037, 'LOSSES': {'G': tensor(4.2510, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.4110, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.4110, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.1916, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(4.7145, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(3.1836, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.0409, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 221 4.76% running, current time: 14.75 s
+Epoch 221 14.29% running, current time: 34.42 s
+Epoch 221 23.81% running, current time: 50.17 s
+Epoch 221 33.33% running, current time: 66.41 s
+Epoch 221 40.48% running, current time: 76.64 s
+Epoch 221 47.62% running, current time: 90.70 s
+Epoch 221 57.14% running, current time: 108.92 s
+Epoch 221 61.90% running, current time: 122.77 s
+Epoch 221 71.43% running, current time: 135.98 s
+Epoch 221 80.95% running, current time: 153.55 s
+Epoch 221 85.71% running, current time: 164.15 s
+Epoch 221 95.24% running, current time: 187.72 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 221, 'TIME': 189.00519490242004, 'LOSSES': {'G': tensor(4.2454, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.7093, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.4752, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.2341, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.8696, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(7.4512, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(1.9356, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.3712, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 222 0.00% running, current time: 15.78 s
+Epoch 222 9.52% running, current time: 29.68 s
+Epoch 222 19.05% running, current time: 48.69 s
+Epoch 222 28.57% running, current time: 62.74 s
+Epoch 222 38.10% running, current time: 86.80 s
+Epoch 222 47.62% running, current time: 101.33 s
+Epoch 222 52.38% running, current time: 111.78 s
+Epoch 222 61.90% running, current time: 132.34 s
+Epoch 222 71.43% running, current time: 145.75 s
+Epoch 222 76.19% running, current time: 159.34 s
+Epoch 222 83.33% running, current time: 169.64 s
+Epoch 222 90.48% running, current time: 184.89 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 222, 'TIME': 194.55580472946167, 'LOSSES': {'G': tensor(4.2575, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.8847, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(4.8234, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(3.6712, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.3292, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 223 4.76% running, current time: 20.63 s
+Epoch 223 11.90% running, current time: 31.30 s
+Epoch 223 14.29% running, current time: 47.21 s
+Epoch 223 23.81% running, current time: 62.19 s
+Epoch 223 33.33% running, current time: 82.87 s
+Epoch 223 38.10% running, current time: 96.87 s
+Epoch 223 47.62% running, current time: 108.58 s
+Epoch 223 57.14% running, current time: 126.13 s
+Epoch 223 66.67% running, current time: 142.72 s
+Epoch 223 76.19% running, current time: 161.36 s
+Epoch 223 80.95% running, current time: 174.07 s
+Epoch 223 90.48% running, current time: 187.44 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 223, 'TIME': 196.5692777633667, 'LOSSES': {'G': tensor(2.7672, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.6318, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.6318, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.5591, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.9460, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(3.4003, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.3893, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 224 4.76% running, current time: 13.94 s
+Epoch 224 11.90% running, current time: 24.60 s
+Epoch 224 19.05% running, current time: 36.14 s
+Epoch 224 28.57% running, current time: 52.04 s
+Epoch 224 38.10% running, current time: 68.92 s
+Epoch 224 45.24% running, current time: 79.15 s
+Epoch 224 52.38% running, current time: 93.52 s
+Epoch 224 57.14% running, current time: 104.02 s
+Epoch 224 66.67% running, current time: 116.40 s
+Epoch 224 76.19% running, current time: 133.90 s
+Epoch 224 85.71% running, current time: 147.88 s
+Epoch 224 95.24% running, current time: 162.72 s
+{'EPOCH': 224, 'TIME': 163.9342348575592, 'LOSSES': {'G': tensor(4.8435, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.4817, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.4790, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(3.0704, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(2.4687, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 225 4.76% running, current time: 13.44 s
+Epoch 225 9.52% running, current time: 25.57 s
+Epoch 225 14.29% running, current time: 36.97 s
+Epoch 225 23.81% running, current time: 50.86 s
+Epoch 225 28.57% running, current time: 61.28 s
+Epoch 225 38.10% running, current time: 76.19 s
+Epoch 225 47.62% running, current time: 91.47 s
+Epoch 225 52.38% running, current time: 102.99 s
+Epoch 225 61.90% running, current time: 117.48 s
+Epoch 225 69.05% running, current time: 128.24 s
+Epoch 225 76.19% running, current time: 142.05 s
+Epoch 225 80.95% running, current time: 153.54 s
+Epoch 225 85.71% running, current time: 166.26 s
+Epoch 225 95.24% running, current time: 178.74 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 225, 'TIME': 179.7982256412506, 'LOSSES': {'G': tensor(2.7210, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.0016, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.0016, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.1412, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(2.7933, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(3.2332, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.4762, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 226 4.76% running, current time: 12.59 s
+Epoch 226 14.29% running, current time: 25.44 s
+Epoch 226 21.43% running, current time: 35.70 s
+Epoch 226 28.57% running, current time: 51.92 s
+Epoch 226 38.10% running, current time: 65.71 s
+Epoch 226 47.62% running, current time: 81.13 s
+Epoch 226 54.76% running, current time: 91.98 s
+Epoch 226 61.90% running, current time: 107.72 s
+Epoch 226 71.43% running, current time: 121.44 s
+Epoch 226 78.57% running, current time: 132.37 s
+Epoch 226 85.71% running, current time: 147.61 s
+Epoch 226 95.24% running, current time: 159.81 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 226, 'TIME': 160.8993318080902, 'LOSSES': {'G': tensor(3.3357, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.0255, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.0255, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.6670, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(1.9776, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.5707, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.8698, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 227 4.76% running, current time: 15.86 s
+Epoch 227 14.29% running, current time: 32.18 s
+Epoch 227 23.81% running, current time: 46.80 s
+Epoch 227 33.33% running, current time: 64.48 s
+Epoch 227 42.86% running, current time: 80.29 s
+Epoch 227 47.62% running, current time: 95.62 s
+Epoch 227 57.14% running, current time: 110.76 s
+Epoch 227 66.67% running, current time: 121.50 s
+Epoch 227 76.19% running, current time: 136.93 s
+Epoch 227 83.33% running, current time: 147.18 s
+Epoch 227 90.48% running, current time: 161.83 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 227, 'TIME': 171.0532066822052, 'LOSSES': {'G': tensor(3.3268, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.1126, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.1126, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.4035, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(6.0395, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(3.4958, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(4.0351, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 228 4.76% running, current time: 19.43 s
+Epoch 228 9.52% running, current time: 31.59 s
+Epoch 228 16.67% running, current time: 41.98 s
+Epoch 228 19.05% running, current time: 52.25 s
+Epoch 228 28.57% running, current time: 67.47 s
+Epoch 228 38.10% running, current time: 83.45 s
+Epoch 228 47.62% running, current time: 96.07 s
+Epoch 228 54.76% running, current time: 106.41 s
+Epoch 228 61.90% running, current time: 118.96 s
+Epoch 228 71.43% running, current time: 132.34 s
+Epoch 228 76.19% running, current time: 150.39 s
+Epoch 228 85.71% running, current time: 166.28 s
+Epoch 228 92.86% running, current time: 176.42 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 228, 'TIME': 183.6060574054718, 'LOSSES': {'G': tensor(0.0581, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.1616, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.1616, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.6139, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.9015, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.5149, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.6320, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 229 4.76% running, current time: 13.09 s
+Epoch 229 14.29% running, current time: 29.67 s
+Epoch 229 23.81% running, current time: 46.70 s
+Epoch 229 33.33% running, current time: 63.76 s
+Epoch 229 42.86% running, current time: 79.22 s
+Epoch 229 47.62% running, current time: 90.92 s
+Epoch 229 57.14% running, current time: 111.01 s
+Epoch 229 61.90% running, current time: 128.31 s
+Epoch 229 71.43% running, current time: 143.75 s
+Epoch 229 80.95% running, current time: 160.73 s
+Epoch 229 88.10% running, current time: 171.46 s
+Epoch 229 95.24% running, current time: 183.17 s
+{'EPOCH': 229, 'TIME': 184.38325333595276, 'LOSSES': {'G': tensor(2.2370, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(1.6163, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(1.4738, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.1425, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.2295, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.0349, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.9883, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.9870, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 230 4.76% running, current time: 10.96 s
+Epoch 230 9.52% running, current time: 23.26 s
+Epoch 230 16.67% running, current time: 33.38 s
+Epoch 230 23.81% running, current time: 47.50 s
+Epoch 230 30.95% running, current time: 57.54 s
+Epoch 230 38.10% running, current time: 74.70 s
+Epoch 230 47.62% running, current time: 96.24 s
+Epoch 230 57.14% running, current time: 111.52 s
+Epoch 230 66.67% running, current time: 124.07 s
+Epoch 230 76.19% running, current time: 139.84 s
+Epoch 230 80.95% running, current time: 151.39 s
+Epoch 230 85.71% running, current time: 164.40 s
+Epoch 230 90.48% running, current time: 178.75 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 230, 'TIME': 187.67719912528992, 'LOSSES': {'G': tensor(2.8660, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.8041, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(9.9131, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(1.9754, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(5.6437, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 231 4.76% running, current time: 17.00 s
+Epoch 231 14.29% running, current time: 34.16 s
+Epoch 231 23.81% running, current time: 47.55 s
+Epoch 231 28.57% running, current time: 58.73 s
+Epoch 231 38.10% running, current time: 71.33 s
+Epoch 231 47.62% running, current time: 85.80 s
+Epoch 231 57.14% running, current time: 102.53 s
+Epoch 231 66.67% running, current time: 116.79 s
+Epoch 231 76.19% running, current time: 132.88 s
+Epoch 231 83.33% running, current time: 142.93 s
+Epoch 231 90.48% running, current time: 157.25 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 231, 'TIME': 165.3167655467987, 'LOSSES': {'G': tensor(2.4790, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.0716, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.0431, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.0285, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.8947, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(4.9753, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(1.9439, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.0350, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 232 4.76% running, current time: 15.59 s
+Epoch 232 11.90% running, current time: 26.58 s
+Epoch 232 19.05% running, current time: 40.32 s
+Epoch 232 28.57% running, current time: 56.25 s
+Epoch 232 33.33% running, current time: 66.31 s
+Epoch 232 40.48% running, current time: 76.51 s
+Epoch 232 47.62% running, current time: 92.33 s
+Epoch 232 57.14% running, current time: 105.83 s
+Epoch 232 66.67% running, current time: 122.29 s
+Epoch 232 76.19% running, current time: 136.75 s
+Epoch 232 85.71% running, current time: 151.70 s
+Epoch 232 95.24% running, current time: 165.78 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 232, 'TIME': 167.02374529838562, 'LOSSES': {'G': tensor(1.7664, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(1.0007, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(1.0007, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.8787, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(7.0985, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.6087, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.5523, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 233 4.76% running, current time: 15.63 s
+Epoch 233 11.90% running, current time: 26.15 s
+Epoch 233 16.67% running, current time: 37.19 s
+Epoch 233 23.81% running, current time: 49.82 s
+Epoch 233 28.57% running, current time: 65.57 s
+Epoch 233 38.10% running, current time: 84.81 s
+Epoch 233 47.62% running, current time: 100.20 s
+Epoch 233 57.14% running, current time: 115.08 s
+Epoch 233 66.67% running, current time: 127.35 s
+Epoch 233 76.19% running, current time: 142.68 s
+Epoch 233 85.71% running, current time: 159.39 s
+Epoch 233 95.24% running, current time: 176.91 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 233, 'TIME': 178.01945877075195, 'LOSSES': {'G': tensor(7.4772, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(1.0879, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(1.0879, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.8808, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(3.3109, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(3.4336, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.3608, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 234 2.38% running, current time: 10.93 s
+Epoch 234 9.52% running, current time: 30.73 s
+Epoch 234 19.05% running, current time: 44.27 s
+Epoch 234 28.57% running, current time: 58.00 s
+Epoch 234 38.10% running, current time: 72.34 s
+Epoch 234 47.62% running, current time: 86.36 s
+Epoch 234 57.14% running, current time: 100.46 s
+Epoch 234 61.90% running, current time: 116.80 s
+Epoch 234 66.67% running, current time: 128.54 s
+Epoch 234 76.19% running, current time: 143.23 s
+Epoch 234 83.33% running, current time: 153.27 s
+Epoch 234 90.48% running, current time: 169.28 s
+Epoch 234 97.62% running, current time: 179.28 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 234, 'TIME': 179.27979564666748, 'LOSSES': {'G': tensor(4.0941, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.2669, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(3.0548, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.1497, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(4.0855, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 235 4.76% running, current time: 13.78 s
+Epoch 235 14.29% running, current time: 28.43 s
+Epoch 235 23.81% running, current time: 43.77 s
+Epoch 235 33.33% running, current time: 56.85 s
+Epoch 235 40.48% running, current time: 67.88 s
+Epoch 235 47.62% running, current time: 83.03 s
+Epoch 235 57.14% running, current time: 97.44 s
+Epoch 235 64.29% running, current time: 108.36 s
+Epoch 235 71.43% running, current time: 126.31 s
+Epoch 235 80.95% running, current time: 142.56 s
+Epoch 235 85.71% running, current time: 157.64 s
+Epoch 235 95.24% running, current time: 170.98 s
+{'EPOCH': 235, 'TIME': 172.1509509086609, 'LOSSES': {'G': tensor(0.9747, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.4845, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(9.8574, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.5598, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(5.0594, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 236 4.76% running, current time: 16.89 s
+Epoch 236 14.29% running, current time: 30.83 s
+Epoch 236 19.05% running, current time: 42.15 s
+Epoch 236 28.57% running, current time: 58.90 s
+Epoch 236 33.33% running, current time: 73.06 s
+Epoch 236 42.86% running, current time: 86.90 s
+Epoch 236 52.38% running, current time: 101.22 s
+Epoch 236 59.52% running, current time: 111.98 s
+Epoch 236 61.90% running, current time: 122.63 s
+Epoch 236 71.43% running, current time: 136.65 s
+Epoch 236 76.19% running, current time: 148.74 s
+Epoch 236 83.33% running, current time: 158.97 s
+Epoch 236 90.48% running, current time: 174.03 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 236, 'TIME': 183.29884958267212, 'LOSSES': {'G': tensor(2.2855, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.0434, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.0434, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.4946, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(3.5584, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(1.9604, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.9549, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 237 4.76% running, current time: 13.85 s
+Epoch 237 9.52% running, current time: 29.39 s
+Epoch 237 14.29% running, current time: 46.83 s
+Epoch 237 23.81% running, current time: 62.09 s
+Epoch 237 33.33% running, current time: 77.82 s
+Epoch 237 42.86% running, current time: 92.33 s
+Epoch 237 52.38% running, current time: 106.43 s
+Epoch 237 59.52% running, current time: 117.69 s
+Epoch 237 61.90% running, current time: 127.75 s
+Epoch 237 71.43% running, current time: 147.84 s
+Epoch 237 80.95% running, current time: 160.23 s
+Epoch 237 85.71% running, current time: 175.42 s
+Epoch 237 92.86% running, current time: 185.79 s
+{'EPOCH': 237, 'TIME': 194.75353360176086, 'LOSSES': {'G': tensor(2.8420, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(4.5459, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.0103, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.5500, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.6879, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 238 4.76% running, current time: 10.97 s
+Epoch 238 9.52% running, current time: 25.89 s
+Epoch 238 14.29% running, current time: 36.07 s
+Epoch 238 19.05% running, current time: 47.89 s
+Epoch 238 28.57% running, current time: 58.69 s
+Epoch 238 38.10% running, current time: 75.64 s
+Epoch 238 42.86% running, current time: 86.68 s
+Epoch 238 50.00% running, current time: 97.42 s
+Epoch 238 57.14% running, current time: 109.80 s
+Epoch 238 64.29% running, current time: 120.17 s
+Epoch 238 71.43% running, current time: 135.15 s
+Epoch 238 80.95% running, current time: 150.43 s
+Epoch 238 85.71% running, current time: 165.33 s
+Epoch 238 90.48% running, current time: 177.69 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 238, 'TIME': 185.305162191391, 'LOSSES': {'G': tensor(-0.1361, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.1592, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.1592, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.5238, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(9.7935, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.4650, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(4.2192, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 239 4.76% running, current time: 14.65 s
+Epoch 239 14.29% running, current time: 33.20 s
+Epoch 239 19.05% running, current time: 45.35 s
+Epoch 239 26.19% running, current time: 56.55 s
+Epoch 239 33.33% running, current time: 72.46 s
+Epoch 239 40.48% running, current time: 83.56 s
+Epoch 239 47.62% running, current time: 95.60 s
+Epoch 239 54.76% running, current time: 106.66 s
+Epoch 239 61.90% running, current time: 121.99 s
+Epoch 239 71.43% running, current time: 139.80 s
+Epoch 239 78.57% running, current time: 150.01 s
+Epoch 239 85.71% running, current time: 165.33 s
+Epoch 239 92.86% running, current time: 175.91 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 239, 'TIME': 185.79474401474, 'LOSSES': {'G': tensor(3.1762, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.0403, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.0334, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.0070, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(4.0087, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(1.1052, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.9928, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(2.8441, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 240 0.00% running, current time: 11.34 s
+Epoch 240 9.52% running, current time: 27.11 s
+Epoch 240 19.05% running, current time: 43.38 s
+Epoch 240 26.19% running, current time: 53.43 s
+Epoch 240 33.33% running, current time: 65.09 s
+Epoch 240 40.48% running, current time: 75.15 s
+Epoch 240 47.62% running, current time: 91.15 s
+Epoch 240 52.38% running, current time: 104.03 s
+Epoch 240 61.90% running, current time: 121.33 s
+Epoch 240 71.43% running, current time: 143.97 s
+Epoch 240 76.19% running, current time: 156.23 s
+Epoch 240 85.71% running, current time: 172.80 s
+Epoch 240 92.86% running, current time: 183.26 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 240, 'TIME': 193.2355933189392, 'LOSSES': {'G': tensor(6.4198, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.0073, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.0073, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(4.4367, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.4910, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.8272, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.9964, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 241 2.38% running, current time: 10.99 s
+Epoch 241 9.52% running, current time: 27.85 s
+Epoch 241 16.67% running, current time: 38.91 s
+Epoch 241 19.05% running, current time: 54.17 s
+Epoch 241 23.81% running, current time: 69.35 s
+Epoch 241 33.33% running, current time: 83.24 s
+Epoch 241 40.48% running, current time: 94.44 s
+Epoch 241 47.62% running, current time: 108.92 s
+Epoch 241 57.14% running, current time: 125.46 s
+Epoch 241 64.29% running, current time: 135.58 s
+Epoch 241 71.43% running, current time: 162.02 s
+Epoch 241 80.95% running, current time: 178.35 s
+Epoch 241 90.48% running, current time: 191.87 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 241, 'TIME': 199.56867456436157, 'LOSSES': {'G': tensor(2.2229, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(4.8550, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(1.6306, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(5.2710, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(4.1244, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 242 4.76% running, current time: 16.86 s
+Epoch 242 9.52% running, current time: 29.45 s
+Epoch 242 16.67% running, current time: 39.94 s
+Epoch 242 19.05% running, current time: 58.16 s
+Epoch 242 28.57% running, current time: 71.37 s
+Epoch 242 38.10% running, current time: 86.63 s
+Epoch 242 42.86% running, current time: 105.91 s
+Epoch 242 47.62% running, current time: 135.34 s
+Epoch 242 57.14% running, current time: 151.08 s
+Epoch 242 66.67% running, current time: 165.62 s
+Epoch 242 76.19% running, current time: 189.75 s
+Epoch 242 80.95% running, current time: 233.62 s
+Epoch 242 85.71% running, current time: 275.32 s
+Epoch 242 90.48% running, current time: 292.75 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 242, 'TIME': 301.36580324172974, 'LOSSES': {'G': tensor(2.3205, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(1.0683, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(1.0683, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.3615, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(7.6748, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.2541, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.7738, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 243 0.00% running, current time: 11.54 s
+Epoch 243 7.14% running, current time: 21.56 s
+Epoch 243 14.29% running, current time: 34.99 s
+Epoch 243 23.81% running, current time: 49.08 s
+Epoch 243 30.95% running, current time: 60.13 s
+Epoch 243 38.10% running, current time: 73.28 s
+Epoch 243 42.86% running, current time: 84.11 s
+Epoch 243 50.00% running, current time: 95.14 s
+Epoch 243 57.14% running, current time: 107.42 s
+Epoch 243 66.67% running, current time: 123.64 s
+Epoch 243 73.81% running, current time: 133.81 s
+Epoch 243 80.95% running, current time: 147.55 s
+Epoch 243 90.48% running, current time: 165.56 s
+Epoch 243 97.62% running, current time: 176.22 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 243, 'TIME': 176.22318196296692, 'LOSSES': {'G': tensor(3.7204, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.8239, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.5989, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.2250, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.8675, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.2021, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.2465, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.7999, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 244 4.76% running, current time: 16.72 s
+Epoch 244 11.90% running, current time: 27.60 s
+Epoch 244 19.05% running, current time: 38.35 s
+Epoch 244 28.57% running, current time: 54.48 s
+Epoch 244 38.10% running, current time: 72.58 s
+Epoch 244 42.86% running, current time: 84.87 s
+Epoch 244 52.38% running, current time: 100.04 s
+Epoch 244 61.90% running, current time: 113.71 s
+Epoch 244 71.43% running, current time: 127.10 s
+Epoch 244 80.95% running, current time: 143.16 s
+Epoch 244 90.48% running, current time: 158.13 s
+Epoch 244 97.62% running, current time: 168.26 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 244, 'TIME': 168.26024055480957, 'LOSSES': {'G': tensor(3.0963, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.1269, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(6.6576, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.6203, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.6576, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 245 4.76% running, current time: 14.04 s
+Epoch 245 14.29% running, current time: 26.36 s
+Epoch 245 19.05% running, current time: 38.15 s
+Epoch 245 23.81% running, current time: 49.41 s
+Epoch 245 33.33% running, current time: 64.14 s
+Epoch 245 40.48% running, current time: 74.45 s
+Epoch 245 47.62% running, current time: 95.81 s
+Epoch 245 52.38% running, current time: 109.69 s
+Epoch 245 61.90% running, current time: 124.34 s
+Epoch 245 66.67% running, current time: 136.05 s
+Epoch 245 71.43% running, current time: 146.74 s
+Epoch 245 76.19% running, current time: 158.33 s
+Epoch 245 85.71% running, current time: 173.81 s
+Epoch 245 95.24% running, current time: 186.59 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 245, 'TIME': 187.67408204078674, 'LOSSES': {'G': tensor(3.2001, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.4249, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(4.4162, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.1300, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(2.9891, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 246 4.76% running, current time: 14.24 s
+Epoch 246 9.52% running, current time: 24.80 s
+Epoch 246 19.05% running, current time: 35.92 s
+Epoch 246 28.57% running, current time: 54.15 s
+Epoch 246 38.10% running, current time: 66.92 s
+Epoch 246 47.62% running, current time: 83.13 s
+Epoch 246 57.14% running, current time: 102.80 s
+Epoch 246 61.90% running, current time: 113.85 s
+Epoch 246 66.67% running, current time: 127.10 s
+Epoch 246 76.19% running, current time: 142.22 s
+Epoch 246 85.71% running, current time: 159.00 s
+Epoch 246 92.86% running, current time: 169.48 s
+{'EPOCH': 246, 'TIME': 175.60491919517517, 'LOSSES': {'G': tensor(2.7757, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(4.3864, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.9345, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.8838, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.4575, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 247 4.76% running, current time: 15.31 s
+Epoch 247 14.29% running, current time: 29.05 s
+Epoch 247 23.81% running, current time: 43.44 s
+Epoch 247 33.33% running, current time: 57.16 s
+Epoch 247 38.10% running, current time: 67.70 s
+Epoch 247 42.86% running, current time: 77.72 s
+Epoch 247 52.38% running, current time: 93.92 s
+Epoch 247 57.14% running, current time: 104.93 s
+Epoch 247 66.67% running, current time: 119.88 s
+Epoch 247 73.81% running, current time: 131.16 s
+Epoch 247 80.95% running, current time: 145.47 s
+Epoch 247 85.71% running, current time: 155.54 s
+Epoch 247 95.24% running, current time: 170.99 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 247, 'TIME': 172.25649738311768, 'LOSSES': {'G': tensor(5.2430, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.5889, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.2476, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.3413, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.1671, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(3.1317, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.3504, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.5691, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 248 4.76% running, current time: 14.98 s
+Epoch 248 14.29% running, current time: 29.90 s
+Epoch 248 19.05% running, current time: 41.91 s
+Epoch 248 28.57% running, current time: 58.72 s
+Epoch 248 38.10% running, current time: 71.58 s
+Epoch 248 47.62% running, current time: 90.81 s
+Epoch 248 57.14% running, current time: 111.14 s
+Epoch 248 64.29% running, current time: 121.27 s
+Epoch 248 71.43% running, current time: 140.77 s
+Epoch 248 80.95% running, current time: 157.34 s
+Epoch 248 88.10% running, current time: 167.80 s
+Epoch 248 95.24% running, current time: 178.67 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 248, 'TIME': 179.99157881736755, 'LOSSES': {'G': tensor(1.9363, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.3384, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(2.9374, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.0509, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.6531, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 249 4.76% running, current time: 15.76 s
+Epoch 249 11.90% running, current time: 25.79 s
+Epoch 249 19.05% running, current time: 40.03 s
+Epoch 249 28.57% running, current time: 56.79 s
+Epoch 249 38.10% running, current time: 71.79 s
+Epoch 249 47.62% running, current time: 89.11 s
+Epoch 249 52.38% running, current time: 101.68 s
+Epoch 249 61.90% running, current time: 117.74 s
+Epoch 249 66.67% running, current time: 131.25 s
+Epoch 249 73.81% running, current time: 141.27 s
+Epoch 249 80.95% running, current time: 162.45 s
+Epoch 249 90.48% running, current time: 179.61 s
+Epoch 249 97.62% running, current time: 189.62 s
+{'EPOCH': 249, 'TIME': 189.61944150924683, 'LOSSES': {'G': tensor(4.8153, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.4771, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(6.0493, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.2800, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.5086, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 250 0.00% running, current time: 14.15 s
+Epoch 250 9.52% running, current time: 30.27 s
+Epoch 250 19.05% running, current time: 47.00 s
+Epoch 250 28.57% running, current time: 61.09 s
+Epoch 250 33.33% running, current time: 76.57 s
+Epoch 250 40.48% running, current time: 87.00 s
+Epoch 250 47.62% running, current time: 100.95 s
+Epoch 250 57.14% running, current time: 116.97 s
+Epoch 250 61.90% running, current time: 128.93 s
+Epoch 250 71.43% running, current time: 144.11 s
+Epoch 250 80.95% running, current time: 161.03 s
+Epoch 250 90.48% running, current time: 175.90 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 250, 'TIME': 182.6742103099823, 'LOSSES': {'G': tensor(0.2685, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.8131, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(3.6713, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(1.6409, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.2698, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 251 0.00% running, current time: 10.27 s
+Epoch 251 9.52% running, current time: 23.03 s
+Epoch 251 14.29% running, current time: 33.93 s
+Epoch 251 23.81% running, current time: 47.95 s
+Epoch 251 30.95% running, current time: 58.74 s
+Epoch 251 33.33% running, current time: 72.90 s
+Epoch 251 42.86% running, current time: 88.05 s
+Epoch 251 52.38% running, current time: 99.98 s
+Epoch 251 59.52% running, current time: 110.45 s
+Epoch 251 66.67% running, current time: 126.00 s
+Epoch 251 76.19% running, current time: 141.44 s
+Epoch 251 83.33% running, current time: 151.76 s
+Epoch 251 90.48% running, current time: 165.84 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 251, 'TIME': 174.87756991386414, 'LOSSES': {'G': tensor(2.8695, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.2977, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.1203, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.1774, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.8970, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.7669, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.8115, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.3401, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 252 4.76% running, current time: 16.09 s
+Epoch 252 14.29% running, current time: 31.46 s
+Epoch 252 23.81% running, current time: 43.67 s
+Epoch 252 33.33% running, current time: 57.27 s
+Epoch 252 38.10% running, current time: 67.76 s
+Epoch 252 47.62% running, current time: 83.42 s
+Epoch 252 52.38% running, current time: 97.52 s
+Epoch 252 57.14% running, current time: 110.96 s
+Epoch 252 61.90% running, current time: 123.33 s
+Epoch 252 71.43% running, current time: 137.55 s
+Epoch 252 80.95% running, current time: 152.63 s
+Epoch 252 90.48% running, current time: 169.04 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 252, 'TIME': 176.5350821018219, 'LOSSES': {'G': tensor(2.3419, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.6917, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(2.2633, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(3.0470, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(4.9492, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 253 4.76% running, current time: 13.04 s
+Epoch 253 14.29% running, current time: 24.82 s
+Epoch 253 19.05% running, current time: 43.09 s
+Epoch 253 28.57% running, current time: 58.30 s
+Epoch 253 38.10% running, current time: 84.19 s
+Epoch 253 47.62% running, current time: 101.55 s
+Epoch 253 57.14% running, current time: 113.99 s
+Epoch 253 66.67% running, current time: 135.25 s
+Epoch 253 76.19% running, current time: 151.51 s
+Epoch 253 85.71% running, current time: 173.79 s
+Epoch 253 95.24% running, current time: 188.40 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 253, 'TIME': 189.58186602592468, 'LOSSES': {'G': tensor(3.3659, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.3817, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(6.8095, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.0045, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(2.8857, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 254 4.76% running, current time: 15.75 s
+Epoch 254 11.90% running, current time: 25.78 s
+Epoch 254 14.29% running, current time: 36.85 s
+Epoch 254 23.81% running, current time: 53.20 s
+Epoch 254 28.57% running, current time: 70.25 s
+Epoch 254 38.10% running, current time: 84.57 s
+Epoch 254 47.62% running, current time: 99.18 s
+Epoch 254 54.76% running, current time: 110.03 s
+Epoch 254 61.90% running, current time: 124.49 s
+Epoch 254 71.43% running, current time: 138.29 s
+Epoch 254 76.19% running, current time: 151.95 s
+Epoch 254 80.95% running, current time: 163.37 s
+Epoch 254 85.71% running, current time: 176.14 s
+Epoch 254 90.48% running, current time: 187.57 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 254, 'TIME': 196.88438248634338, 'LOSSES': {'G': tensor(3.9010, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.9665, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(8.5738, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.6777, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.1249, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 255 4.76% running, current time: 15.25 s
+Epoch 255 11.90% running, current time: 25.56 s
+Epoch 255 14.29% running, current time: 35.68 s
+Epoch 255 19.05% running, current time: 47.21 s
+Epoch 255 26.19% running, current time: 57.86 s
+Epoch 255 28.57% running, current time: 71.84 s
+Epoch 255 35.71% running, current time: 82.38 s
+Epoch 255 38.10% running, current time: 92.85 s
+Epoch 255 47.62% running, current time: 111.66 s
+Epoch 255 57.14% running, current time: 133.11 s
+Epoch 255 61.90% running, current time: 145.95 s
+Epoch 255 66.67% running, current time: 156.31 s
+Epoch 255 71.43% running, current time: 169.10 s
+Epoch 255 80.95% running, current time: 185.53 s
+Epoch 255 88.10% running, current time: 196.14 s
+Epoch 255 95.24% running, current time: 208.26 s
+{'EPOCH': 255, 'TIME': 209.68043541908264, 'LOSSES': {'G': tensor(2.5091, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.0783, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(3.3843, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(1.9673, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.6852, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 256 4.76% running, current time: 13.25 s
+Epoch 256 14.29% running, current time: 28.97 s
+Epoch 256 23.81% running, current time: 50.79 s
+Epoch 256 33.33% running, current time: 65.02 s
+Epoch 256 42.86% running, current time: 77.97 s
+Epoch 256 52.38% running, current time: 93.68 s
+Epoch 256 59.52% running, current time: 104.40 s
+Epoch 256 66.67% running, current time: 121.33 s
+Epoch 256 76.19% running, current time: 141.00 s
+Epoch 256 85.71% running, current time: 152.33 s
+Epoch 256 90.48% running, current time: 164.72 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 256, 'TIME': 173.25791907310486, 'LOSSES': {'G': tensor(2.3360, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(5.5283e-05, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(5.5283e-05, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.3378, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(6.2963, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(1.6570, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.4077, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 257 0.00% running, current time: 14.22 s
+Epoch 257 9.52% running, current time: 33.75 s
+Epoch 257 19.05% running, current time: 46.41 s
+Epoch 257 23.81% running, current time: 58.47 s
+Epoch 257 33.33% running, current time: 76.01 s
+Epoch 257 42.86% running, current time: 90.31 s
+Epoch 257 52.38% running, current time: 109.81 s
+Epoch 257 61.90% running, current time: 127.57 s
+Epoch 257 69.05% running, current time: 137.93 s
+Epoch 257 76.19% running, current time: 150.61 s
+Epoch 257 85.71% running, current time: 167.16 s
+Epoch 257 95.24% running, current time: 181.93 s
+{'EPOCH': 257, 'TIME': 183.49355053901672, 'LOSSES': {'G': tensor(1.0679, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.4594, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(3.3862, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.1483, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(4.2301, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 258 0.00% running, current time: 10.29 s
+Epoch 258 9.52% running, current time: 26.14 s
+Epoch 258 19.05% running, current time: 39.01 s
+Epoch 258 28.57% running, current time: 55.39 s
+Epoch 258 33.33% running, current time: 67.90 s
+Epoch 258 42.86% running, current time: 85.94 s
+Epoch 258 52.38% running, current time: 104.96 s
+Epoch 258 61.90% running, current time: 120.63 s
+Epoch 258 71.43% running, current time: 133.88 s
+Epoch 258 76.19% running, current time: 144.57 s
+Epoch 258 83.33% running, current time: 155.19 s
+Epoch 258 90.48% running, current time: 166.49 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 258, 'TIME': 175.65054607391357, 'LOSSES': {'G': tensor(2.6662, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(4.0062, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(0.6006, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.5748, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(4.6160, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 259 4.76% running, current time: 11.21 s
+Epoch 259 11.90% running, current time: 21.38 s
+Epoch 259 19.05% running, current time: 36.74 s
+Epoch 259 23.81% running, current time: 49.82 s
+Epoch 259 28.57% running, current time: 60.74 s
+Epoch 259 33.33% running, current time: 73.73 s
+Epoch 259 42.86% running, current time: 86.81 s
+Epoch 259 52.38% running, current time: 106.00 s
+Epoch 259 61.90% running, current time: 119.70 s
+Epoch 259 66.67% running, current time: 133.44 s
+Epoch 259 76.19% running, current time: 147.18 s
+Epoch 259 85.71% running, current time: 162.59 s
+Epoch 259 90.48% running, current time: 174.62 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 259, 'TIME': 182.42964839935303, 'LOSSES': {'G': tensor(1.8900, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.0495, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.0495, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.2442, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(3.7973, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.4767, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(2.6264, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 260 4.76% running, current time: 15.43 s
+Epoch 260 9.52% running, current time: 26.73 s
+Epoch 260 14.29% running, current time: 40.88 s
+Epoch 260 23.81% running, current time: 55.33 s
+Epoch 260 28.57% running, current time: 65.42 s
+Epoch 260 38.10% running, current time: 84.23 s
+Epoch 260 42.86% running, current time: 94.43 s
+Epoch 260 52.38% running, current time: 109.56 s
+Epoch 260 61.90% running, current time: 124.78 s
+Epoch 260 69.05% running, current time: 134.95 s
+Epoch 260 76.19% running, current time: 145.22 s
+Epoch 260 80.95% running, current time: 159.59 s
+Epoch 260 90.48% running, current time: 172.60 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 260, 'TIME': 179.8747968673706, 'LOSSES': {'G': tensor(1.1995, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.5449, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(4.3380, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.0616, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.1110, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 261 4.76% running, current time: 11.13 s
+Epoch 261 9.52% running, current time: 24.85 s
+Epoch 261 19.05% running, current time: 39.48 s
+Epoch 261 28.57% running, current time: 53.94 s
+Epoch 261 38.10% running, current time: 67.01 s
+Epoch 261 42.86% running, current time: 79.83 s
+Epoch 261 50.00% running, current time: 90.09 s
+Epoch 261 57.14% running, current time: 104.55 s
+Epoch 261 66.67% running, current time: 116.93 s
+Epoch 261 71.43% running, current time: 127.41 s
+Epoch 261 80.95% running, current time: 142.55 s
+Epoch 261 90.48% running, current time: 160.22 s
+Epoch 261 95.24% running, current time: 172.10 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 261, 'TIME': 173.24457573890686, 'LOSSES': {'G': tensor(4.1810, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.0250, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.0250, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.9596, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(3.2202, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.3402, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(2.8573, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 262 0.00% running, current time: 11.95 s
+Epoch 262 9.52% running, current time: 27.69 s
+Epoch 262 16.67% running, current time: 38.51 s
+Epoch 262 19.05% running, current time: 56.45 s
+Epoch 262 26.19% running, current time: 66.77 s
+Epoch 262 28.57% running, current time: 77.44 s
+Epoch 262 38.10% running, current time: 93.47 s
+Epoch 262 45.24% running, current time: 103.98 s
+Epoch 262 52.38% running, current time: 120.29 s
+Epoch 262 57.14% running, current time: 131.23 s
+Epoch 262 66.67% running, current time: 147.63 s
+Epoch 262 71.43% running, current time: 159.58 s
+Epoch 262 80.95% running, current time: 176.69 s
+Epoch 262 88.10% running, current time: 187.73 s
+Epoch 262 95.24% running, current time: 205.53 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 262, 'TIME': 206.97821807861328, 'LOSSES': {'G': tensor(6.8566, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.0002, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.0002, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(1.4221, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(4.6611, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(1.3270, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.5557, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 263 4.76% running, current time: 14.66 s
+Epoch 263 9.52% running, current time: 27.60 s
+Epoch 263 19.05% running, current time: 42.01 s
+Epoch 263 23.81% running, current time: 54.46 s
+Epoch 263 30.95% running, current time: 65.37 s
+Epoch 263 38.10% running, current time: 82.79 s
+Epoch 263 45.24% running, current time: 93.45 s
+Epoch 263 47.62% running, current time: 105.81 s
+Epoch 263 54.76% running, current time: 116.95 s
+Epoch 263 61.90% running, current time: 134.25 s
+Epoch 263 69.05% running, current time: 145.24 s
+Epoch 263 71.43% running, current time: 156.56 s
+Epoch 263 80.95% running, current time: 172.53 s
+Epoch 263 90.48% running, current time: 194.28 s
+Epoch 263 95.24% running, current time: 206.66 s
+{'EPOCH': 263, 'TIME': 208.02903580665588, 'LOSSES': {'G': tensor(4.0924, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.0797, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.0797, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.4594, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.2569, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.7068, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.1023, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 264 4.76% running, current time: 15.73 s
+Epoch 264 11.90% running, current time: 26.68 s
+Epoch 264 19.05% running, current time: 41.18 s
+Epoch 264 28.57% running, current time: 58.31 s
+Epoch 264 35.71% running, current time: 68.78 s
+Epoch 264 38.10% running, current time: 80.68 s
+Epoch 264 47.62% running, current time: 95.45 s
+Epoch 264 57.14% running, current time: 113.37 s
+Epoch 264 66.67% running, current time: 134.10 s
+Epoch 264 76.19% running, current time: 146.69 s
+Epoch 264 85.71% running, current time: 160.38 s
+Epoch 264 95.24% running, current time: 176.18 s
+{'EPOCH': 264, 'TIME': 177.3610463142395, 'LOSSES': {'G': tensor(3.9475, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.0126, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.0126, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.3381, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.3220, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(1.8576, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.6696, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 265 4.76% running, current time: 18.25 s
+Epoch 265 14.29% running, current time: 35.10 s
+Epoch 265 21.43% running, current time: 45.43 s
+Epoch 265 26.19% running, current time: 56.51 s
+Epoch 265 33.33% running, current time: 73.11 s
+Epoch 265 40.48% running, current time: 84.16 s
+Epoch 265 47.62% running, current time: 96.58 s
+Epoch 265 57.14% running, current time: 111.32 s
+Epoch 265 61.90% running, current time: 125.76 s
+Epoch 265 71.43% running, current time: 144.89 s
+Epoch 265 78.57% running, current time: 155.97 s
+Epoch 265 85.71% running, current time: 176.13 s
+Epoch 265 90.48% running, current time: 188.15 s
+Epoch 265 95.24% running, current time: 203.96 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 265, 'TIME': 205.0922646522522, 'LOSSES': {'G': tensor(4.6436, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.0198, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.0198, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.6372, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(6.1047, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(1.9221, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.2456, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 266 4.76% running, current time: 17.97 s
+Epoch 266 14.29% running, current time: 34.40 s
+Epoch 266 21.43% running, current time: 44.79 s
+Epoch 266 28.57% running, current time: 59.94 s
+Epoch 266 38.10% running, current time: 76.05 s
+Epoch 266 42.86% running, current time: 86.57 s
+Epoch 266 52.38% running, current time: 100.07 s
+Epoch 266 61.90% running, current time: 115.85 s
+Epoch 266 71.43% running, current time: 137.95 s
+Epoch 266 80.95% running, current time: 153.46 s
+Epoch 266 90.48% running, current time: 175.40 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 266, 'TIME': 183.8875093460083, 'LOSSES': {'G': tensor(2.8869, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(1.1439, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.5779, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.5660, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.1021, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(10.9262, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(1.8818, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.8538, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 267 4.76% running, current time: 13.87 s
+Epoch 267 11.90% running, current time: 24.48 s
+Epoch 267 14.29% running, current time: 40.48 s
+Epoch 267 23.81% running, current time: 57.01 s
+Epoch 267 28.57% running, current time: 67.69 s
+Epoch 267 38.10% running, current time: 82.65 s
+Epoch 267 45.24% running, current time: 93.52 s
+Epoch 267 52.38% running, current time: 115.60 s
+Epoch 267 61.90% running, current time: 131.85 s
+Epoch 267 71.43% running, current time: 153.69 s
+Epoch 267 80.95% running, current time: 169.12 s
+Epoch 267 90.48% running, current time: 185.30 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 267, 'TIME': 192.4096164703369, 'LOSSES': {'G': tensor(1.7528, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.5738, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(9.3798, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(1.6576, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.7190, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 268 4.76% running, current time: 26.88 s
+Epoch 268 14.29% running, current time: 38.94 s
+Epoch 268 23.81% running, current time: 56.97 s
+Epoch 268 33.33% running, current time: 75.30 s
+Epoch 268 42.86% running, current time: 89.39 s
+Epoch 268 52.38% running, current time: 109.12 s
+Epoch 268 57.14% running, current time: 126.06 s
+Epoch 268 66.67% running, current time: 140.55 s
+Epoch 268 76.19% running, current time: 162.97 s
+Epoch 268 85.71% running, current time: 181.05 s
+Epoch 268 95.24% running, current time: 199.22 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 268, 'TIME': 200.31839752197266, 'LOSSES': {'G': tensor(5.4753, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.3592, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(4.0929, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(1.7939, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(4.8663, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 269 4.76% running, current time: 17.90 s
+Epoch 269 14.29% running, current time: 32.23 s
+Epoch 269 21.43% running, current time: 42.80 s
+Epoch 269 28.57% running, current time: 55.04 s
+Epoch 269 38.10% running, current time: 71.27 s
+Epoch 269 47.62% running, current time: 85.97 s
+Epoch 269 54.76% running, current time: 96.90 s
+Epoch 269 61.90% running, current time: 109.73 s
+Epoch 269 66.67% running, current time: 119.94 s
+Epoch 269 71.43% running, current time: 130.00 s
+Epoch 269 76.19% running, current time: 142.17 s
+Epoch 269 83.33% running, current time: 152.38 s
+Epoch 269 85.71% running, current time: 162.60 s
+Epoch 269 90.48% running, current time: 174.59 s
+Epoch 269 97.62% running, current time: 184.96 s
+{'EPOCH': 269, 'TIME': 184.95988392829895, 'LOSSES': {'G': tensor(3.7287, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.2047, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.4428, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(1.7419, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(2.6831, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 270 4.76% running, current time: 12.18 s
+Epoch 270 9.52% running, current time: 23.33 s
+Epoch 270 19.05% running, current time: 37.95 s
+Epoch 270 28.57% running, current time: 56.27 s
+Epoch 270 38.10% running, current time: 71.29 s
+Epoch 270 42.86% running, current time: 86.43 s
+Epoch 270 52.38% running, current time: 103.45 s
+Epoch 270 59.52% running, current time: 113.87 s
+Epoch 270 66.67% running, current time: 129.88 s
+Epoch 270 76.19% running, current time: 141.90 s
+Epoch 270 85.71% running, current time: 159.17 s
+Epoch 270 95.24% running, current time: 174.36 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 270, 'TIME': 175.72788190841675, 'LOSSES': {'G': tensor(2.0095, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.0708, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.0708, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.7789, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(7.5603, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.2503, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.3770, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 271 2.38% running, current time: 10.69 s
+Epoch 271 7.14% running, current time: 21.22 s
+Epoch 271 9.52% running, current time: 33.97 s
+Epoch 271 19.05% running, current time: 48.40 s
+Epoch 271 23.81% running, current time: 61.87 s
+Epoch 271 33.33% running, current time: 78.47 s
+Epoch 271 42.86% running, current time: 92.76 s
+Epoch 271 52.38% running, current time: 109.91 s
+Epoch 271 61.90% running, current time: 131.07 s
+Epoch 271 71.43% running, current time: 146.86 s
+Epoch 271 76.19% running, current time: 158.73 s
+Epoch 271 83.33% running, current time: 169.13 s
+Epoch 271 90.48% running, current time: 184.79 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 271, 'TIME': 194.5931212902069, 'LOSSES': {'G': tensor(4.3353, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.5108, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.0346, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.4762, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.0139, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(8.3596, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.1706, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(4.8467, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 272 4.76% running, current time: 19.38 s
+Epoch 272 14.29% running, current time: 37.01 s
+Epoch 272 23.81% running, current time: 51.08 s
+Epoch 272 33.33% running, current time: 65.84 s
+Epoch 272 40.48% running, current time: 76.26 s
+Epoch 272 47.62% running, current time: 92.85 s
+Epoch 272 52.38% running, current time: 103.67 s
+Epoch 272 61.90% running, current time: 119.51 s
+Epoch 272 71.43% running, current time: 136.43 s
+Epoch 272 80.95% running, current time: 148.88 s
+Epoch 272 90.48% running, current time: 163.52 s
+Epoch 272 97.62% running, current time: 176.56 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 272, 'TIME': 176.56192326545715, 'LOSSES': {'G': tensor(2.6339, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(1.5348, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(7.3229, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(1.4913, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.2190, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 273 0.00% running, current time: 11.35 s
+Epoch 273 4.76% running, current time: 22.32 s
+Epoch 273 9.52% running, current time: 36.67 s
+Epoch 273 16.67% running, current time: 46.94 s
+Epoch 273 23.81% running, current time: 60.39 s
+Epoch 273 28.57% running, current time: 73.16 s
+Epoch 273 38.10% running, current time: 85.57 s
+Epoch 273 45.24% running, current time: 96.49 s
+Epoch 273 52.38% running, current time: 114.28 s
+Epoch 273 61.90% running, current time: 131.27 s
+Epoch 273 66.67% running, current time: 142.07 s
+Epoch 273 71.43% running, current time: 154.66 s
+Epoch 273 80.95% running, current time: 169.02 s
+Epoch 273 90.48% running, current time: 184.80 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 273, 'TIME': 192.08335781097412, 'LOSSES': {'G': tensor(3.2320, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.5307, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(8.3230, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(1.9390, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(2.8599, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 274 4.76% running, current time: 14.19 s
+Epoch 274 14.29% running, current time: 34.86 s
+Epoch 274 23.81% running, current time: 56.73 s
+Epoch 274 30.95% running, current time: 67.81 s
+Epoch 274 33.33% running, current time: 79.48 s
+Epoch 274 38.10% running, current time: 91.91 s
+Epoch 274 47.62% running, current time: 106.24 s
+Epoch 274 52.38% running, current time: 117.55 s
+Epoch 274 61.90% running, current time: 130.03 s
+Epoch 274 71.43% running, current time: 155.77 s
+Epoch 274 80.95% running, current time: 170.72 s
+Epoch 274 85.71% running, current time: 184.29 s
+Epoch 274 95.24% running, current time: 198.45 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 274, 'TIME': 199.62957668304443, 'LOSSES': {'G': tensor(1.5694, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.6535, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(6.4011, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(3.8136, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(2.7807, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 275 4.76% running, current time: 16.58 s
+Epoch 275 11.90% running, current time: 27.41 s
+Epoch 275 19.05% running, current time: 46.98 s
+Epoch 275 28.57% running, current time: 62.93 s
+Epoch 275 38.10% running, current time: 76.36 s
+Epoch 275 47.62% running, current time: 94.22 s
+Epoch 275 57.14% running, current time: 108.29 s
+Epoch 275 64.29% running, current time: 118.48 s
+Epoch 275 71.43% running, current time: 131.49 s
+Epoch 275 80.95% running, current time: 147.00 s
+Epoch 275 90.48% running, current time: 163.72 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 275, 'TIME': 170.62497210502625, 'LOSSES': {'G': tensor(-0.2289, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.0917, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.0917, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(4.0005, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.4550, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(3.6267, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(4.4304, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 276 4.76% running, current time: 13.61 s
+Epoch 276 14.29% running, current time: 30.44 s
+Epoch 276 23.81% running, current time: 50.11 s
+Epoch 276 28.57% running, current time: 64.06 s
+Epoch 276 33.33% running, current time: 74.68 s
+Epoch 276 42.86% running, current time: 90.01 s
+Epoch 276 52.38% running, current time: 110.59 s
+Epoch 276 61.90% running, current time: 124.65 s
+Epoch 276 71.43% running, current time: 136.77 s
+Epoch 276 76.19% running, current time: 149.08 s
+Epoch 276 85.71% running, current time: 165.08 s
+Epoch 276 95.24% running, current time: 187.29 s
+{'EPOCH': 276, 'TIME': 188.49056577682495, 'LOSSES': {'G': tensor(3.9850, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.6120, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(2.7743, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(4.2306, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.1390, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 277 4.76% running, current time: 16.32 s
+Epoch 277 14.29% running, current time: 30.31 s
+Epoch 277 23.81% running, current time: 50.63 s
+Epoch 277 33.33% running, current time: 65.95 s
+Epoch 277 42.86% running, current time: 83.61 s
+Epoch 277 47.62% running, current time: 95.61 s
+Epoch 277 57.14% running, current time: 109.91 s
+Epoch 277 61.90% running, current time: 124.88 s
+Epoch 277 71.43% running, current time: 141.74 s
+Epoch 277 80.95% running, current time: 160.51 s
+Epoch 277 90.48% running, current time: 175.78 s
+Epoch 277 95.24% running, current time: 186.37 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 277, 'TIME': 187.5318489074707, 'LOSSES': {'G': tensor(4.0045, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.5566, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(7.0989, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.6184, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.2082, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 278 4.76% running, current time: 14.82 s
+Epoch 278 11.90% running, current time: 24.93 s
+Epoch 278 19.05% running, current time: 40.04 s
+Epoch 278 28.57% running, current time: 55.99 s
+Epoch 278 38.10% running, current time: 72.46 s
+Epoch 278 45.24% running, current time: 82.59 s
+Epoch 278 47.62% running, current time: 99.31 s
+Epoch 278 57.14% running, current time: 113.62 s
+Epoch 278 66.67% running, current time: 130.52 s
+Epoch 278 76.19% running, current time: 143.28 s
+Epoch 278 80.95% running, current time: 155.13 s
+Epoch 278 88.10% running, current time: 166.13 s
+Epoch 278 95.24% running, current time: 179.85 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 278, 'TIME': 180.86346673965454, 'LOSSES': {'G': tensor(2.6380, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.4289, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.4012, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.4199, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.1990, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 279 4.76% running, current time: 17.14 s
+Epoch 279 14.29% running, current time: 34.28 s
+Epoch 279 19.05% running, current time: 49.83 s
+Epoch 279 28.57% running, current time: 64.04 s
+Epoch 279 33.33% running, current time: 82.98 s
+Epoch 279 40.48% running, current time: 93.68 s
+Epoch 279 47.62% running, current time: 108.56 s
+Epoch 279 57.14% running, current time: 128.53 s
+Epoch 279 64.29% running, current time: 139.27 s
+Epoch 279 71.43% running, current time: 155.63 s
+Epoch 279 76.19% running, current time: 165.82 s
+Epoch 279 85.71% running, current time: 183.03 s
+Epoch 279 95.24% running, current time: 199.10 s
+{'EPOCH': 279, 'TIME': 200.59194660186768, 'LOSSES': {'G': tensor(1.3826, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.0203, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.0203, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(4.1435, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.5549, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.7866, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(2.6775, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 280 4.76% running, current time: 17.91 s
+Epoch 280 11.90% running, current time: 29.23 s
+Epoch 280 19.05% running, current time: 44.43 s
+Epoch 280 28.57% running, current time: 62.91 s
+Epoch 280 35.71% running, current time: 73.23 s
+Epoch 280 42.86% running, current time: 89.45 s
+Epoch 280 52.38% running, current time: 103.43 s
+Epoch 280 61.90% running, current time: 119.62 s
+Epoch 280 69.05% running, current time: 129.91 s
+Epoch 280 76.19% running, current time: 144.75 s
+Epoch 280 85.71% running, current time: 161.38 s
+Epoch 280 92.86% running, current time: 171.84 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 280, 'TIME': 178.55883502960205, 'LOSSES': {'G': tensor(2.0099, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.1446, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.1046, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.0400, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.5405, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(2.9351, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(1.7950, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(2.7380, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 281 4.76% running, current time: 19.07 s
+Epoch 281 9.52% running, current time: 32.65 s
+Epoch 281 19.05% running, current time: 47.77 s
+Epoch 281 28.57% running, current time: 61.81 s
+Epoch 281 38.10% running, current time: 75.51 s
+Epoch 281 47.62% running, current time: 95.98 s
+Epoch 281 52.38% running, current time: 109.34 s
+Epoch 281 61.90% running, current time: 127.90 s
+Epoch 281 71.43% running, current time: 144.13 s
+Epoch 281 80.95% running, current time: 163.71 s
+Epoch 281 88.10% running, current time: 174.46 s
+Epoch 281 95.24% running, current time: 188.07 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 281, 'TIME': 189.29275941848755, 'LOSSES': {'G': tensor(2.5755, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.7408, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(2.2385, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.4415, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.7796, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 282 4.76% running, current time: 14.85 s
+Epoch 282 14.29% running, current time: 31.74 s
+Epoch 282 19.05% running, current time: 42.26 s
+Epoch 282 28.57% running, current time: 65.42 s
+Epoch 282 33.33% running, current time: 77.24 s
+Epoch 282 40.48% running, current time: 87.85 s
+Epoch 282 47.62% running, current time: 103.34 s
+Epoch 282 52.38% running, current time: 117.28 s
+Epoch 282 61.90% running, current time: 133.78 s
+Epoch 282 71.43% running, current time: 151.14 s
+Epoch 282 80.95% running, current time: 166.61 s
+Epoch 282 88.10% running, current time: 176.96 s
+Epoch 282 92.86% running, current time: 187.78 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 282, 'TIME': 197.73343420028687, 'LOSSES': {'G': tensor(1.6450, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.1074, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.1074, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(1.9132, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.4974, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(1.9889, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.0080, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 283 0.00% running, current time: 10.86 s
+Epoch 283 4.76% running, current time: 21.27 s
+Epoch 283 14.29% running, current time: 37.22 s
+Epoch 283 19.05% running, current time: 54.58 s
+Epoch 283 28.57% running, current time: 68.46 s
+Epoch 283 35.71% running, current time: 79.69 s
+Epoch 283 42.86% running, current time: 94.18 s
+Epoch 283 52.38% running, current time: 112.06 s
+Epoch 283 57.14% running, current time: 128.27 s
+Epoch 283 66.67% running, current time: 153.30 s
+Epoch 283 73.81% running, current time: 164.38 s
+Epoch 283 76.19% running, current time: 177.20 s
+Epoch 283 85.71% running, current time: 194.96 s
+Epoch 283 95.24% running, current time: 209.86 s
+{'EPOCH': 283, 'TIME': 211.86460638046265, 'LOSSES': {'G': tensor(-0.7036, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.8876, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.8138, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.1534, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(2.8587, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 284 0.00% running, current time: 16.67 s
+Epoch 284 4.76% running, current time: 27.12 s
+Epoch 284 14.29% running, current time: 48.17 s
+Epoch 284 19.05% running, current time: 58.32 s
+Epoch 284 23.81% running, current time: 69.30 s
+Epoch 284 33.33% running, current time: 82.56 s
+Epoch 284 38.10% running, current time: 94.07 s
+Epoch 284 47.62% running, current time: 108.17 s
+Epoch 284 57.14% running, current time: 120.88 s
+Epoch 284 64.29% running, current time: 131.46 s
+Epoch 284 71.43% running, current time: 146.77 s
+Epoch 284 76.19% running, current time: 161.63 s
+Epoch 284 83.33% running, current time: 171.71 s
+Epoch 284 90.48% running, current time: 189.67 s
+{'EPOCH': 284, 'TIME': 197.94049906730652, 'LOSSES': {'G': tensor(2.8594, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.0788, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.0788, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.0397, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(3.8481, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(1.3915, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.3745, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 285 4.76% running, current time: 14.80 s
+Epoch 285 11.90% running, current time: 25.74 s
+Epoch 285 19.05% running, current time: 44.71 s
+Epoch 285 23.81% running, current time: 54.94 s
+Epoch 285 28.57% running, current time: 67.75 s
+Epoch 285 33.33% running, current time: 83.01 s
+Epoch 285 42.86% running, current time: 103.98 s
+Epoch 285 52.38% running, current time: 117.52 s
+Epoch 285 61.90% running, current time: 130.84 s
+Epoch 285 71.43% running, current time: 146.38 s
+Epoch 285 76.19% running, current time: 156.54 s
+Epoch 285 85.71% running, current time: 172.20 s
+Epoch 285 90.48% running, current time: 185.19 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 285, 'TIME': 194.2868092060089, 'LOSSES': {'G': tensor(1.9719, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.2740, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(4.8448, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(1.9117, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.9133, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 286 4.76% running, current time: 21.83 s
+Epoch 286 11.90% running, current time: 32.39 s
+Epoch 286 19.05% running, current time: 46.35 s
+Epoch 286 28.57% running, current time: 64.04 s
+Epoch 286 33.33% running, current time: 81.29 s
+Epoch 286 42.86% running, current time: 97.22 s
+Epoch 286 47.62% running, current time: 114.37 s
+Epoch 286 57.14% running, current time: 128.14 s
+Epoch 286 66.67% running, current time: 142.46 s
+Epoch 286 76.19% running, current time: 157.18 s
+Epoch 286 85.71% running, current time: 170.53 s
+Epoch 286 92.86% running, current time: 181.42 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 286, 'TIME': 189.14800262451172, 'LOSSES': {'G': tensor(3.0462, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.2795, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.2795, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.1102, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(3.1131, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.7416, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.2396, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 287 4.76% running, current time: 14.24 s
+Epoch 287 9.52% running, current time: 26.08 s
+Epoch 287 19.05% running, current time: 41.23 s
+Epoch 287 26.19% running, current time: 51.53 s
+Epoch 287 33.33% running, current time: 63.29 s
+Epoch 287 42.86% running, current time: 85.30 s
+Epoch 287 50.00% running, current time: 95.75 s
+Epoch 287 57.14% running, current time: 111.84 s
+Epoch 287 66.67% running, current time: 123.32 s
+Epoch 287 76.19% running, current time: 135.83 s
+Epoch 287 85.71% running, current time: 150.46 s
+Epoch 287 95.24% running, current time: 166.35 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 287, 'TIME': 167.51162791252136, 'LOSSES': {'G': tensor(3.8845, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(4.2322, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(9.9133, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.3150, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.9425, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 288 4.76% running, current time: 14.82 s
+Epoch 288 9.52% running, current time: 28.85 s
+Epoch 288 19.05% running, current time: 45.18 s
+Epoch 288 23.81% running, current time: 65.15 s
+Epoch 288 30.95% running, current time: 75.67 s
+Epoch 288 38.10% running, current time: 92.62 s
+Epoch 288 45.24% running, current time: 103.26 s
+Epoch 288 52.38% running, current time: 119.32 s
+Epoch 288 61.90% running, current time: 135.17 s
+Epoch 288 69.05% running, current time: 145.25 s
+Epoch 288 76.19% running, current time: 161.30 s
+Epoch 288 80.95% running, current time: 172.87 s
+Epoch 288 88.10% running, current time: 183.20 s
+Epoch 288 90.48% running, current time: 193.49 s
+Epoch 288 97.62% running, current time: 204.39 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 288, 'TIME': 204.39111018180847, 'LOSSES': {'G': tensor(3.6402, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.5359, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(1.4025, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(3.8466, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.5925, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 289 4.76% running, current time: 14.08 s
+Epoch 289 14.29% running, current time: 36.92 s
+Epoch 289 21.43% running, current time: 47.37 s
+Epoch 289 28.57% running, current time: 62.01 s
+Epoch 289 38.10% running, current time: 76.31 s
+Epoch 289 47.62% running, current time: 91.58 s
+Epoch 289 52.38% running, current time: 103.83 s
+Epoch 289 61.90% running, current time: 125.49 s
+Epoch 289 71.43% running, current time: 145.00 s
+Epoch 289 78.57% running, current time: 155.09 s
+Epoch 289 83.33% running, current time: 165.93 s
+Epoch 289 90.48% running, current time: 182.18 s
+Epoch 289 97.62% running, current time: 192.25 s
+{'EPOCH': 289, 'TIME': 192.24960660934448, 'LOSSES': {'G': tensor(3.6517, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.8831, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.7305, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.6471, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.2576, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 290 4.76% running, current time: 13.03 s
+Epoch 290 14.29% running, current time: 39.92 s
+Epoch 290 19.05% running, current time: 58.55 s
+Epoch 290 23.81% running, current time: 72.28 s
+Epoch 290 28.57% running, current time: 85.60 s
+Epoch 290 35.71% running, current time: 95.81 s
+Epoch 290 42.86% running, current time: 112.77 s
+Epoch 290 52.38% running, current time: 128.91 s
+Epoch 290 61.90% running, current time: 145.75 s
+Epoch 290 71.43% running, current time: 160.38 s
+Epoch 290 78.57% running, current time: 171.26 s
+Epoch 290 85.71% running, current time: 186.16 s
+Epoch 290 95.24% running, current time: 201.24 s
+{'EPOCH': 290, 'TIME': 202.52510905265808, 'LOSSES': {'G': tensor(1.1643, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.1711, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(4.0675, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.5081, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.3612, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 291 2.38% running, current time: 10.29 s
+Epoch 291 9.52% running, current time: 24.42 s
+Epoch 291 14.29% running, current time: 34.88 s
+Epoch 291 23.81% running, current time: 51.85 s
+Epoch 291 33.33% running, current time: 66.34 s
+Epoch 291 38.10% running, current time: 79.79 s
+Epoch 291 45.24% running, current time: 90.18 s
+Epoch 291 52.38% running, current time: 105.19 s
+Epoch 291 61.90% running, current time: 124.10 s
+Epoch 291 71.43% running, current time: 142.51 s
+Epoch 291 76.19% running, current time: 154.79 s
+Epoch 291 80.95% running, current time: 169.83 s
+Epoch 291 85.71% running, current time: 182.20 s
+Epoch 291 95.24% running, current time: 195.50 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 291, 'TIME': 196.7260296344757, 'LOSSES': {'G': tensor(1.9873, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.7015, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(2.9904, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.8730, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(4.0250, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 292 4.76% running, current time: 16.16 s
+Epoch 292 14.29% running, current time: 34.50 s
+Epoch 292 23.81% running, current time: 50.40 s
+Epoch 292 30.95% running, current time: 61.24 s
+Epoch 292 38.10% running, current time: 76.00 s
+Epoch 292 47.62% running, current time: 94.74 s
+Epoch 292 57.14% running, current time: 109.45 s
+Epoch 292 61.90% running, current time: 128.67 s
+Epoch 292 66.67% running, current time: 141.58 s
+Epoch 292 73.81% running, current time: 152.16 s
+Epoch 292 80.95% running, current time: 164.85 s
+Epoch 292 90.48% running, current time: 179.73 s
+Epoch 292 95.24% running, current time: 193.63 s
+{'EPOCH': 292, 'TIME': 194.67904043197632, 'LOSSES': {'G': tensor(6.3489, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.6118, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(4.0532, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.9051, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(2.9145, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 293 4.76% running, current time: 16.99 s
+Epoch 293 9.52% running, current time: 30.42 s
+Epoch 293 19.05% running, current time: 43.38 s
+Epoch 293 28.57% running, current time: 57.68 s
+Epoch 293 38.10% running, current time: 72.94 s
+Epoch 293 42.86% running, current time: 83.02 s
+Epoch 293 52.38% running, current time: 96.96 s
+Epoch 293 61.90% running, current time: 109.89 s
+Epoch 293 71.43% running, current time: 124.66 s
+Epoch 293 80.95% running, current time: 140.34 s
+Epoch 293 85.71% running, current time: 154.81 s
+Epoch 293 95.24% running, current time: 167.72 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 293, 'TIME': 168.80316996574402, 'LOSSES': {'G': tensor(0.8329, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.0686, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.0609, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0.0077, device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.4169, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.5024, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(3.0205, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.9343, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 294 4.76% running, current time: 15.36 s
+Epoch 294 11.90% running, current time: 26.47 s
+Epoch 294 19.05% running, current time: 38.10 s
+Epoch 294 28.57% running, current time: 59.44 s
+Epoch 294 33.33% running, current time: 71.21 s
+Epoch 294 42.86% running, current time: 85.22 s
+Epoch 294 52.38% running, current time: 97.82 s
+Epoch 294 59.52% running, current time: 109.30 s
+Epoch 294 66.67% running, current time: 128.66 s
+Epoch 294 71.43% running, current time: 142.03 s
+Epoch 294 80.95% running, current time: 154.15 s
+Epoch 294 90.48% running, current time: 169.13 s
+Epoch 294 97.62% running, current time: 179.95 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 294, 'TIME': 179.9570508003235, 'LOSSES': {'G': tensor(1.6522, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.5877, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.5877, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.8539, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(6.4017, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.6403, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.4795, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 295 4.76% running, current time: 11.36 s
+Epoch 295 14.29% running, current time: 29.98 s
+Epoch 295 21.43% running, current time: 41.02 s
+Epoch 295 28.57% running, current time: 57.45 s
+Epoch 295 38.10% running, current time: 72.09 s
+Epoch 295 42.86% running, current time: 82.37 s
+Epoch 295 52.38% running, current time: 99.62 s
+Epoch 295 59.52% running, current time: 110.18 s
+Epoch 295 66.67% running, current time: 124.21 s
+Epoch 295 76.19% running, current time: 150.34 s
+Epoch 295 85.71% running, current time: 164.14 s
+Epoch 295 95.24% running, current time: 182.06 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 295, 'TIME': 183.3726646900177, 'LOSSES': {'G': tensor(5.7262, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0.2156, device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0.2156, device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.3610, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(7.9778, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.5708, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(2.9704, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 296 2.38% running, current time: 10.44 s
+Epoch 296 9.52% running, current time: 27.46 s
+Epoch 296 16.67% running, current time: 38.55 s
+Epoch 296 23.81% running, current time: 56.91 s
+Epoch 296 28.57% running, current time: 68.39 s
+Epoch 296 35.71% running, current time: 78.39 s
+Epoch 296 38.10% running, current time: 88.81 s
+Epoch 296 47.62% running, current time: 102.37 s
+Epoch 296 54.76% running, current time: 112.45 s
+Epoch 296 61.90% running, current time: 127.81 s
+Epoch 296 66.67% running, current time: 141.64 s
+Epoch 296 76.19% running, current time: 156.70 s
+Epoch 296 85.71% running, current time: 171.51 s
+Epoch 296 95.24% running, current time: 187.27 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 296, 'TIME': 188.71248030662537, 'LOSSES': {'G': tensor(2.8638, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.2528, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(5.9987, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.7838, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.3256, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 297 4.76% running, current time: 13.25 s
+Epoch 297 11.90% running, current time: 23.73 s
+Epoch 297 16.67% running, current time: 34.08 s
+Epoch 297 23.81% running, current time: 52.07 s
+Epoch 297 28.57% running, current time: 72.81 s
+Epoch 297 33.33% running, current time: 85.50 s
+Epoch 297 38.10% running, current time: 98.02 s
+Epoch 297 42.86% running, current time: 108.80 s
+Epoch 297 52.38% running, current time: 125.50 s
+Epoch 297 57.14% running, current time: 137.99 s
+Epoch 297 61.90% running, current time: 150.74 s
+Epoch 297 71.43% running, current time: 162.96 s
+Epoch 297 80.95% running, current time: 178.34 s
+Epoch 297 90.48% running, current time: 192.81 s
+Epoch 297 95.24% running, current time: 203.81 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 297, 'TIME': 205.18570017814636, 'LOSSES': {'G': tensor(4.0838, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.0532, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(6.1206, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.5564, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.3496, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 298 4.76% running, current time: 15.61 s
+Epoch 298 9.52% running, current time: 26.53 s
+Epoch 298 19.05% running, current time: 42.53 s
+Epoch 298 28.57% running, current time: 59.17 s
+Epoch 298 35.71% running, current time: 70.30 s
+Epoch 298 42.86% running, current time: 82.62 s
+Epoch 298 50.00% running, current time: 93.97 s
+Epoch 298 57.14% running, current time: 108.85 s
+Epoch 298 61.90% running, current time: 125.11 s
+Epoch 298 66.67% running, current time: 138.32 s
+Epoch 298 73.81% running, current time: 148.99 s
+Epoch 298 76.19% running, current time: 164.85 s
+Epoch 298 85.71% running, current time: 183.94 s
+Epoch 298 95.24% running, current time: 202.71 s
+WARNING:root:Images sizes do not match. This will causes images to be display incorrectly in the UI.
+{'EPOCH': 298, 'TIME': 204.03431630134583, 'LOSSES': {'G': tensor(4.1969, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(3.1322, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(3.0224, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(2.5188, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.7588, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
+Epoch 299 4.76% running, current time: 14.41 s
+Epoch 299 14.29% running, current time: 31.25 s
+Epoch 299 21.43% running, current time: 42.48 s
+Epoch 299 26.19% running, current time: 52.52 s
+Epoch 299 33.33% running, current time: 68.52 s
+Epoch 299 42.86% running, current time: 84.01 s
+Epoch 299 52.38% running, current time: 98.06 s
+Epoch 299 59.52% running, current time: 108.64 s
+Epoch 299 66.67% running, current time: 125.10 s
+Epoch 299 76.19% running, current time: 142.52 s
+Epoch 299 83.33% running, current time: 152.92 s
+Epoch 299 90.48% running, current time: 167.37 s
+Epoch 299 95.24% running, current time: 186.65 s
+{'EPOCH': 299, 'TIME': 187.86775660514832, 'LOSSES': {'G': tensor(4.0769, device='cuda:0', grad_fn=<SubBackward0>), 'D': tensor(0., device='cuda:0', grad_fn=<AddBackward0>), 'Dfake': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'Dreal': tensor(0., device='cuda:0', grad_fn=<DivBackward0>), 'OCR_fake': tensor(2.7802, device='cuda:0', grad_fn=<MulBackward0>), 'OCR_real': tensor(1.4270, device='cuda:0', grad_fn=<MeanBackward0>), 'w_fake': tensor(4.1823, device='cuda:0', grad_fn=<MulBackward0>), 'w_real': tensor(3.3615, device='cuda:0', grad_fn=<MeanBackward0>), 'cycle': 0, 'lda1': 0, 'lda2': 0, 'KLD': 0}}
